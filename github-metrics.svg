@@ -129,19 +129,25 @@
                         </div>
                         <div class="tracklist">
                             <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGwAAAwEAAwEAAAAAAAAAAAAAAAQFAwECBgj/xAAsEAACAQMDBAEDAwUAAAAAAAABAgMABBESITEFE0FRYQYigRQVkUNxodHh/8QAGQEBAQEAAwAAAAAAAAAAAAAAAQIAAwQF/8QAHREBAAMBAAIDAAAAAAAAAAAAAQACESEDEjFRYf/aAAwDAQACEQMRAD8A+fO1bQxRSNMJpDgtENsZHv2DWU8kOs9qM4YbjGMb+N/VNWsyG0uXuMOShVdgW1eN/Xz+K6F1FxFJbxqrKOVIwCBjzQsoOTC3MCTEyqXVkbCjlW8Zzzjmq9507p0CQ3C3GqK4R2RdJGlgAQvPv7fXzU2bsvDEGBS4DEMyp9pX2TnJOf5FMCKWKO5iEAfKqQyrq2xsc+M8/wCqdCBVfiNz9NiH0xJKEgE8FxiSYSscqdlAAGD/AHz4oqPIpWAjQwK41bnb8Giq2GM3tezb3kHcjSSMOpdXOxGfPxW/XpLWa5Y2ccSwqP6bHckk53/ilLaTt3CzSDVpYMMrnJHjHqqPQ7GPq2qJpBDLbqD3CAVZcnII8n88VHp+zkvbqBJgkDKIIIyGeTI1HO2MAevJpq2nuLAXEZU6s4PPPsU9b9HDT3t3Z3cEi2ZEudwAvIJGOM7YHGc0jDJPKAv6oa0YlEZSQTtjSfnHxxWa6Qrdq6TjvSXHT7ma41SOWVe4+58bZ/FFUZruaH6Ye2urAiW4lMi3RUDY4yvG2dOdjRQh9zWVwyRbeS3NwBdqzRg76Tg/9/xW9lfT295NP0/VD3dSmGMnOjnnHjHNFFJyD1jEkrfpbZHjeNG3aRmIDIxzuF2x5+cUrA8Ud59uprdGDHQxGsA7/IGPyKKKleSmpPW9Q690fqUaWn7IbdYdRGm6eTKgEbA8UUUV1/JZ2eh4aVa9J//Z" width="32" height="32" alt="" />
+                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGwAAAgMAAwAAAAAAAAAAAAAAAAcDBggCBAX/xAAwEAABAwMDAgQEBgMAAAAAAAABAgMEAAUREiExBgcTIkFRCBRhcSMyM4GRoUKxwf/EABcBAQEBAQAAAAAAAAAAAAAAAAMEAQL/xAAbEQEAAgMBAQAAAAAAAAAAAAABAAIDESESMf/aAAwDAQACEQMRAD8Antlrs2CtVrg5G+VNIH+69+deram1G3utW5yIkfpKbSpIP7Dbes2udcXkrKkvox/inQCAffB5P3qK0r6g6nuTNqt7j778lWlLDR0JPuSBgY9ya3SqsLyajGvFrsEhD860WiLLksqSnwGz5MqOMlI229qoE5TMhao0m2R4rijpBba8NSCeOOf+05rF2zndD2uZNvUiLKL5bSPBdUC2rfIOdjsefeq7dLPbp843GUzLbtUYgOzGkKeKSCSRgcnbG+wzvUt8y5fJLcWGph9biSebWy6ttxJStCilQI4I2NFdq7PGVcpUnzYeeU55udyTvRVUm5H3N+G99TqHLZe0eAVeduU0QtI+6dj/AFTG6U6G6Z7W2125PPl6dpIVMeGFEeqW0fX+aYQe/CT4xJSfasz9wp99uF9uMO1xJy1sLwnJ16UpODjUc4zvkUXptxdEwqrwlrj9SOdyOq0W9MYu29KCpLOrDbKfV1ZHKsbY9zjbmnFbLdAt0RuHDZbbjsJ0hAAwMj1+9LbsnZDZOmXZT7QN2nL1PISkBTaBskHHHqf4q8tOFtUjS2pIWrUvfO+KJqb3WNtDyzOfxGdO2e13uNLssZMT5nV4zKBhBUMHUkemc8DaiufxFT2pF3tzCE+dptZUrPIJ2H9UVZQ5Afs0O9eYico+YSQc4IyR+5FZv7r9RPK6xamW1iWqO2RrDjSkBSgMHTn0IweOd/WiijrQtxnRZqiSboruW5b56pDkKQ6soKQyygqKd+TwDV+T3ValMKEjp68pQAVA/L5Kj9N8D7k0UVhirThOr5LXdsQncK9OX3qJ+WY7zDZSlLbbv5gkDk0UUUwQ5//Z" width="32" height="32" alt="" />
                                 <div class="infos">
-                                    <div class="name">Surround Sound (feat. 21 Savage &amp; Baby Tate)
-Explicit content</div>
-                                    <div class="artist">JID</div>
+                                    <div class="name">Billie Jean</div>
+                                    <div class="artist">Michael Jackson</div>
                                 </div>
                             </div>
                             <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAHAAAAgIDAQEAAAAAAAAAAAAAAAgHCQIEBQMG/8QANhAAAQMDAwEGAgcJAAAAAAAAAQIDBAUGEQASITEHCBMiQbNRYRQVGCMyM4E2ZHR1kbHB0/D/xAAYAQEBAAMAAAAAAAAAAAAAAAAAAwECBP/EAB0RAQACAgIDAAAAAAAAAAAAAAABAgMREyESMUH/2gAMAwEAAhEDEQA/AGcrEpUGkzpaEhSo7C3QFdCUpJ5/ppQYfeevibJQxHpVB3q6fcunHz/M02l3nFp1o/CC/wC2rVb1uvStzsentJXIWCecA7Qk55P6HHy1i29de1cMUm8cnUJ+e7w9+IY3t0+gur37diYzvAx1J8TA/wC51oT+8vfETYF02i+Jg7x4DmwH4fj6j459cems+68/a0+oVqBc/wBWmXIdZRCRLa8roJUVJTny7jgcHk+medfMd5+lW9RrwgRbfiMxpZjFyelh7egLKyEp25O1QAORxwRxrSvl9WzTh1PHB2LXqDtWtumVB9KUOyozby0oHAKkgnHy0a8LHQEWXQUpGB9AY9tOjVHIzvPiz67/AAD/ALatVo0moyqTUWJ0B0tSWSShWAeoIPB6jBI1Zbe37GV7+XyPbVqvrskuqFaV3tS6xBZn0eS2qJOZcbCz4K+FFOfUcHjqMj10Ez9jd/WzPthhVz0JqpXLbzaPBUlGFuxWjltQz5FOIKsAEgkcg51CPajULdqV4S5FnQ34tJUBgPL3KWs5Klc8gZOBkk4Gc86nGd2LWtT5Cr2o13siyW0GS40lZLpR1LKVg87shOD5hnBBOlhPXQWd2bxaFDH7ix7adGsrRGLUoo+EJj206NBz35ouem3BSGI0uI4GXIviyWtqFFQUncnnzD19OulO+y3epcKRPogT6KU85/hGjRoOlD7uV/RaTPpSZ9CVEmFClbpD2EKSQdyQE4yehyDxrSHdWvLnNUoP6Ou/69GjQOLRYqoNHgRHCFLjx22lEdCUpAP9tGjRoP/Z" width="32" height="32" alt="" />
+                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAUDBAcGAv/EACsQAAIBAwMDAwQCAwAAAAAAAAECAwAEEQUSIQYTQTFRgRQVImEHoTJx4f/EABkBAAIDAQAAAAAAAAAAAAAAAAMEAQIFBv/EACERAAICAgMAAgMAAAAAAAAAAAECAAMRIQQSMQUiQXGh/9oADAMBAAIRAxEAPwDLOk7ULCkUuztMSe2Vwc/s0a1pFl3kX6Kd5bjIRIc7Rg4GMAnNR6OYrjqeO5dmdY4+7t3eAM4r1rep3tzfOyzz2lvnckUchC5xwxA8n3rpuqrXsQFj9rOg/EUWHSd9qQuUzBavao0zd8lDtUeRjI8D0AzSG1QXTLlQW8ZGf1XdWmp2th01LcJplrcanvxPPIAVcZOFZRxyPPp81HpF011ZJeHT9Ktp8swaBTGx2842j8fPHHqKz+NQ72fbQh+c9XHqwvs42fT+2yzJuYLwUU4YY9/aimGr3Uj6rcC2eSP/ACYKMAk+o/v59qKlyiMQJnJY5UE4jvpmaBbC6uXcLKibYyCByfQDz5qLWnVox+DCZvxXyeBxSKwuH+3OgQFN642nkHycf6q5Pqv0rMjwhgmNu455x/2nLb1PHwDuP2qi2qce+/qal0n/ABnrh6TfWWtUdTIkxWVtoZRxxjk+58eOeayq7ujdXd5LCioXdikagcDPGP15rQNE60u/tljYPfoRHnarS7e6jDDIw9d4IBB5B+a4DW4zZajdl7numIlI8lVJBAwdoHHBrM4/Ksz1cSfkasP3U5U/yLNRvlkZHaJu8MF29yP7oqIT70CXCBkI4PsaKP8AZtjETUBRjEqQSooJ5HnaDUpuu4pUtyxHLDJoopQ68j6bO57u8oyyK+UQjgnBPx61bv8AU479LV5EVZlgEUrY5cgkKSfPGB8UUURgBZqUsOQRFjyYVyNvAwBmiiiqM5BwIIAYn//Z" width="32" height="32" alt="" />
                                 <div class="infos">
-                                    <div class="name">Sky
+                                    <div class="name">Woman
 Explicit content</div>
-                                    <div class="artist">Playboi Carti</div>
+                                    <div class="artist">Doja Cat</div>
+                                </div>
+                            </div>
+                            <div class="track">
+                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgABAQEAAwEAAAAAAAAAAAAAAAYFAQMHAv/EADMQAAEDAwMBBQcCBwAAAAAAAAECAwQABREGEiETFCIxQVEHMmFxgZGhFUIjM7HB0eHw/8QAFwEBAQEBAAAAAAAAAAAAAAAABQQGA//EACYRAAICAgEDAgcAAAAAAAAAAAECAAMEEQUSITETFCIjUXGR0fD/2gAMAwEAAhEDEQA/AKmxwezuFSm8RyQlYPx4zjy9Kt49u2QR2Nxt15nvtqzkFGcEn8/ap+4ahgWJcm3XJtJlsNBS1dNSkrSocDj7c8c0s86D257SLMl6MpxsyC4lIWFDZ1AORycY4PGOKlbGa07PiabJvaz4h/CULUK+pAHQbwlRUkf8PjX09HUW2Y8kpTKKS4trcCo8+Q8SPpUd7P8AWMO26eNledlvTnX3S2p1lRaIHKkJPrgZx6mtCDrKy3K/T7p2aeXIsdSlAxfcQlPeVkn3s+XpmiM/ivVboUdx33I7K3bqDDtO6XDWpSlupKR5eg/3Su9q+xNRThBtZcW6mMiSt1TeEJSoDA8eDz4Uoo8bkVnp1Brk9NtMNTPvmnhqf2oXSIZD0SE5CbLqm0ghxI29zJ+OD9Kjlfqca4m92+ItlpNxU2xJJG4DZsCSD5bfM16bpu+t9fehttDpG0rxlRHzpqawyriltMB+WiHvLqmGNmFnGCDn9v0JPhW4vpurBER4/nKn0GGxoD9/mQeh7dLbu1puS0OPRYk97tDayNkbcE/xOPM5/FXmixHcuOqo9wT0mkyAwFOHb1gNwJPrnmpa06Gnt9ZmdMdefW5jhtSUpRxkqWeCTn4n516C9aocbL8l115Zyf5mE/j+uakoW2yz5i+J2z86hmLKe31H33Jn2PwotkiXNMqOpuQ9IIR1ByWUjCf70ri6XKJFHShtIR8jz9/OlK+xd+5mYz+YSy4uJEWy4MMqSt2QttWeQE5qwt+qmC0hCZzrZzzhPP5FKU7fQreZnMbJes6WaKtTILKQbpIGM87E/T9tYlz1MwplSFTnnFZ8VJ/wKUqerGQGXZObaV1JWbNjrSXG5Di3SR3SnAApSlXBRqDNYSZ//9k=" width="32" height="32" alt="" />
+                                <div class="infos">
+                                    <div class="name">Macarena (Bayside Boys Remix)</div>
+                                    <div class="artist">Los del Río</div>
                                 </div>
                             </div>
                             <div class="track">
@@ -150,14 +156,6 @@ Explicit content</div>
                                     <div class="name">LIL DEMON
 Explicit content</div>
                                     <div class="artist">Future</div>
-                                </div>
-                            </div>
-                            <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGwAAAQUBAQAAAAAAAAAAAAAAAAMEBQYHAgH/xAAuEAABBAEDAwIFAwUAAAAAAAABAgMEEQAFEiEGMUETcRQVImGRFlGhIyQywdH/xAAZAQADAQEBAAAAAAAAAAAAAAACAwQFAQb/xAAhEQEAAgIABgMAAAAAAAAAAAABAAIDEQQSITFBYSKR8P/aAAwDAQACEQMRAD8AvPxpDvprapwuEJAUPqR5UPYY21jWm9O0fUJ/prcESwUjuo8fxzirqm0yFuLCqSQ2CkWRfc+2cTdk7TX4cZaUvSGVpTvTxXaz9uczTU9SZMqpZPUzON131BFfMmWmLIjKVZYHBSknsCO5Huc1hyUhCGFKCqeUEjjkWL5GZBpcdUvW24iSNxWmgtB2g2PNUe2bhPixYultSpcpDSnkktpXQ3V3As98ZavN2k2DiGlVu+iRPxqi76aG7WFgKG4fSnwo+4wxNpTapKFo3bVEtkkUTXY+3jDF6JVS+ZNqSwR4UM9HMS5bRDjssIcWi920qo1z+2SKo+nSUrb0CBpk6OlqkpakFD6OK8j/AJlQOvTomlNRGFoS2076yDt+oKBsfznX6w1Rxbq2mYLMtaNrkltkByvP1X7Y7nrXoyDDw+TOOUez5dfvuOelNL6cZ06AmG3pT2sIc/uU6i4pDhVZ2hs9gfa/zlj1HpKFr+owPmQUwIbdvwE04goskDdW7v5HccZn7fXGo/Lo0VvSIk1UVf8ASflNBewg8FP3rzjk9Z6q1JnASENypPDyy3S00OAD4of7OG5K1DZEU4dztitg0+WWbqrT48fTIE7Toy40d4CmVg2hY8G+3F/jDINGv6hM0VUKY/8AEtKUF73RuXd+Df2wxdgXZDplafC3jpK4qb66SCNhoFKAmyoHzf7YtAU2pRZfQw08XPRJIsrUb+mlEG67dvvhhhtTe5kufI05N9O8iYkeS3PJSpaWkrtKC43SgmqNVuPcfmsnJrTEFLgY9N9tJdbUp5NBLtf42ATR58cYYZ1dsVueNSGNjpaVbSALPNJSPfmh2usMMMFJVhy21P/Z" width="32" height="32" alt="" />
-                                <div class="infos">
-                                    <div class="name">Bank Account
-Explicit content</div>
-                                    <div class="artist">21 Savage</div>
                                 </div>
                             </div>
                         </div>
@@ -275,7 +273,7 @@ Explicit content</div>
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 28 Nov 2026, 11:07:07 (timezone Asia/Kolkata) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 29 Nov 2026, 10:13:35 (timezone Asia/Kolkata) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
