@@ -129,32 +129,34 @@
                         </div>
                         <div class="tracklist">
                             <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGwAAAgIDAQAAAAAAAAAAAAAAAAYDBAIFBwj/xAAqEAABAwMDAwMEAwAAAAAAAAABAAIDBAUREiFBBhMxB2FxFCIygRVRwf/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABcRAQEBAQAAAAAAAAAAAAAAAAARASH/2gAMAwEAAhEDEQA/APLrW5IGN1IIiQdt1PQRaqqMYGdQ8pj/AIn6itZHCwap8YaOCpuhWbC8gkNJA84HhYkHlNd5sF4sVNHUSwBtHVRtLZC5pyDkD3BVaps8sVPE+SJ7dbc7tIyP73SrC0fhCs1EHbJz4Qqi9aWNkrIwXANzk6l0PpqojhmYxzWygyBxcR92NufI/S5jSSaXg8pmork+FjpYQDMBncrO4p7u9PeOs7tRWW2xA0dA4xRho2DiSe49x2HkgDPCm6qopZvrZJJg+GF5hpafmNrfyJ+Tnb2V70h9R5RHc23BtL22tYY2tgAdjJG55/e/KXvUrqLuXmevhz2JnADQANPtspCud3iMRkgtLShQ3KpFS5xDjn3QtDVxu0q/TVBDh5xyhCI21nucdshlaz8piCcA7AbAbLC5VjbhT6W5yPu2/wBGUIVJ0vbscQ4HPHwhCEH/2Q==" width="32" height="32" alt="" />
+                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgAAAQUBAAAAAAAAAAAAAAAAAAMEBQYIB//EAC0QAAEDAwMBBwQDAQAAAAAAAAECAwQABREGEiExBxMiQVFhcRQVMoEIkbHR/8QAFwEAAwEAAAAAAAAAAAAAAAAAAQIEA//EAB0RAQACAgIDAAAAAAAAAAAAAAEAEQIhAxITMUH/2gAMAwEAAhEDEQA/AMuAcU7gwX5qlIjo3KSMnkDj90klGfI1ZNOxW1Wuc6pwIWSEpyM9Bn98nFM3Uz7htkAmMEyQ1I3NgK2r8PiHrx60vdG4w7r6WOplIyCVO71K+eOP0KeptN2nRZl5bgSXbew6EvyW2j3baj0BI4HxTd8h6Oknd3ifLAAx0/2lq0YfIggaZEEe1FLrRiimg7Ry23kHirXoT6FV1t8e7yVx7c7JSmSsJ/FvI3HI5zjiq0kkHjpU9o62yb1erdbYLYckypAQkeQBxkn0AGTmjmamI2zT/aCu3wtOP6XgxWYdmkwizEjJaKXFv5BCwRyU9CSQTn5rJVwhuwpympDW1afCrafCr3B8wfWu6fyCvko67XHtKVFmLFj7SSMZyTx7HASeeorml6Sq62iTJkoRGnsrLqW9py5gneEpA8OM+2RjNT8ajuVcmNmpTHG0jJAJPxRSa3So9RknyoqiyT0zVuoNGW+Nd3Y1j0fCeghKQlz7Yp7qBu8fejP9f9q/aR7NNL6evP3a1WwsTm0FHDpKUZHi2gn3ooo1fuA+Mn5WmdPXBx92TZoLr76djjq2AXCMY/MjPT34rnsXsT0+3dm5ztxmvW9TilqhPAbVAgAI3jBxgD3PrRRQcSEzZYR2f6IhXJ6c1p62BbzQZUgtBTeBgDCCCEnjqACfOiiin6kxc25//9k=" width="32" height="32" alt="" />
                                 <div class="infos">
-                                    <div class="name">starly (Slowed)</div>
-                                    <div class="artist">LONOWN &amp; riserayss</div>
-                                </div>
-                            </div>
-                            <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgAAAwEAAwAAAAAAAAAAAAAAAAQFBgEDB//EACwQAAEDAwQABQMFAQAAAAAAAAECAxEABAUGEiExBxMiQWEyUZEUFkNxobH/xAAYAQADAQEAAAAAAAAAAAAAAAADBAUGAv/EACgRAAEEAgIABAcBAAAAAAAAAAEAAgMRBCEFEhUiMWEGEzKBkaHB8P/aAAwDAQACEQMRAD8AjZq8w2mtPYi+vMbdZBV6fKS226BCgJmCKkXfiFhcK8EP6Wyto8qFAurTu+IkcU14nvO4vS+lXWEBb9reFwpWJ52TEV5zrfUF7q+9tn7izbt/JRsAQCaj4OAZ2NcW2Ddm0/IXWeq3I8XMSpClJw+VKAoSoOJmT1z9+K4a8UsDfvpab03kbm4WSEhDiNyifgDk/wDKz2MtFYvTy3Mc8i3u1plbjaXeRP547mODyKz+PzOZs83aZFZbunbYKQlLjYCVJVO4GADzJ57qk3io3GgD+0uZZSD02QvW8JmsNqXTOUft8S5aO2qw1Lzm5RVE8RRUrwntJ0dqJCWy2p26SW2/q/jPHNFQ8mL5Mzoxqk00ktHYbV7XbaLnFYtpSSoeeogEEzDcmB2eKyycKnygtDfrHqLUQpKfb4rX5pq3vcfp9+8feaSw4p1XkK9Th2ARu9pnmKkMFmwedft7q7umfrLVwkKUkBUgJVwT3HNbf4eMnhwLWX6717qPyHI5eNN1hb5RV+Ukb90gptSGEgh6CngB3n8911jFoU15qmYcV6g0eVKHuZ6/NVEXL/mFBSjjjZCQCfjgn4iYjjquXlW94ErvHL1qQFJFosIVyqVBSon29uqf46HIjc62/wC+6DNyEsDmswgXF2zon+BP6RQ01h8m2EQA6kqAnstyJHfR67oruxyLOwwmcuscq8Up51K1G4clSVFMCD3AEdz/AHRWE5kuOdL2FG/4FbglfLE18gp1bvR/Ch53F43UemsYyvIFpbCispaICpIjmR1SmP0Bik2V3ZJzFzF1sCpUgrMGRtPtz3RRU2PNngHSN1BHfGyT6gn/ANm2Jy5yoy7ouz6Nh8vb9OyY+8f7zSOQ0BizY2lm5m7kfpitKdu3cJMkKI75+9FFd+K5fp3QxjRNohqbxOOstOabyVjb3rt4bpQc3LAJSQIiRRRRQhI6Ql7jZKOAAKX/2Q==" width="32" height="32" alt="" />
-                                <div class="infos">
-                                    <div class="name">Universal Joint</div>
-                                    <div class="artist">Secret Agent 23 Skidoo</div>
-                                </div>
-                            </div>
-                            <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAUGAgQH/8QALBAAAQMCBQEHBQEAAAAAAAAAAQIDBAARBRITITFRBhQiMkFhcSOBgpGhsf/EABoBAAIDAQEAAAAAAAAAAAAAAAIDAAEEBQb/xAAbEQADAQEBAQEAAAAAAAAAAAAAAQIRIQMSMf/aAAwDAQACEQMRAD8AW9pJOI4Qpl9D7ao775aAKDdG+3Ct/wCVxKxp5ICHi1qaiAFA8JI8Ry57k325q/XBZmYW+1IZDzeZaigj1BuP7U4/2WuhLpisM5vqAWJv4rAi3268g15yFLnqO3vcMYdKZm4SHVKW5JQzqPoir1C2f3YD3JsK5IqJDjLLr4dYDrYcAcUL2uRvY7cfo1iSxGwRzEYbS0xpnd3G9PyAqv5FE7cG/T3FZ7NZm4KW5as0xRuuyrk8gAW9LDj5pj80obSKT6ZmsjIcq1lWYAnNcHeimM9kaIOXhSf9oparg0r8Pmw9F57VaSUqVc3vyTb3ruTLw955D5VGdcYCpCSrbIUJJzcelr15vgStTGkrJOkGl50gHi53/Zp1iDPd8NnvwiC4uOptxCwT4Vc/yjlfLSEUkeTGc4/iEx6Slb7yyTmKz5yblR6nmr2JLLcbDMUhwS3CjsLakBChmzi1lge1/SlbmCSprEWdGjaiXgtNmxuSmxO35UwwJqWphyGpiSEXKVp01cEb7da1etc0HzS3rKRlqJNw9lanLvvFJUALG99/mipKEl1uaUuOKUEJSlKSeBccD04orDU9HoMDU+ziRkMpzjLlKeovVUZrjyTnZDZsObn7EW3ooo7/AEFoVw33MJmFMZwuoacUtLZzJyqV5rEG44Fdy+1MsI+nHWXjcqcC7EjoPDt80UVPtvNIoQgdU09Mbf7tJbeuApTjwWLfASN70UUUVW6elqFKw//Z" width="32" height="32" alt="" />
-                                <div class="infos">
-                                    <div class="name">Low (feat. T-Pain)</div>
-                                    <div class="artist">Flo Rida</div>
-                                </div>
-                            </div>
-                            <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGwAAAQUBAQAAAAAAAAAAAAAAAAMEBQYHAgH/xAAuEAABBAEDAwIFAwUAAAAAAAABAgMEEQAFEiEGMUETcRQVImGRFlGhIyQywdH/xAAZAQADAQEBAAAAAAAAAAAAAAACAwQFAQb/xAAhEQEAAgIABgMAAAAAAAAAAAABAAIDEQQSITFBYSKR8P/aAAwDAQACEQMRAD8AvPxpDvprapwuEJAUPqR5UPYY21jWm9O0fUJ/prcESwUjuo8fxzirqm0yFuLCqSQ2CkWRfc+2cTdk7TX4cZaUvSGVpTvTxXaz9uczTU9SZMqpZPUzON131BFfMmWmLIjKVZYHBSknsCO5Huc1hyUhCGFKCqeUEjjkWL5GZBpcdUvW24iSNxWmgtB2g2PNUe2bhPixYultSpcpDSnkktpXQ3V3As98ZavN2k2DiGlVu+iRPxqi76aG7WFgKG4fSnwo+4wxNpTapKFo3bVEtkkUTXY+3jDF6JVS+ZNqSwR4UM9HMS5bRDjssIcWi920qo1z+2SKo+nSUrb0CBpk6OlqkpakFD6OK8j/AJlQOvTomlNRGFoS2076yDt+oKBsfznX6w1Rxbq2mYLMtaNrkltkByvP1X7Y7nrXoyDDw+TOOUez5dfvuOelNL6cZ06AmG3pT2sIc/uU6i4pDhVZ2hs9gfa/zlj1HpKFr+owPmQUwIbdvwE04goskDdW7v5HccZn7fXGo/Lo0VvSIk1UVf8ASflNBewg8FP3rzjk9Z6q1JnASENypPDyy3S00OAD4of7OG5K1DZEU4dztitg0+WWbqrT48fTIE7Toy40d4CmVg2hY8G+3F/jDINGv6hM0VUKY/8AEtKUF73RuXd+Df2wxdgXZDplafC3jpK4qb66SCNhoFKAmyoHzf7YtAU2pRZfQw08XPRJIsrUb+mlEG67dvvhhhtTe5kufI05N9O8iYkeS3PJSpaWkrtKC43SgmqNVuPcfmsnJrTEFLgY9N9tJdbUp5NBLtf42ATR58cYYZ1dsVueNSGNjpaVbSALPNJSPfmh2usMMMFJVhy21P/Z" width="32" height="32" alt="" />
-                                <div class="infos">
-                                    <div class="name">Bank Account
+                                    <div class="name">NOKIA
 Explicit content</div>
-                                    <div class="artist">21 Savage</div>
+                                    <div class="artist">Drake</div>
+                                </div>
+                            </div>
+                            <div class="track">
+                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGwAAAgIDAQAAAAAAAAAAAAAAAAUGBwEDCAT/xAAtEAABBAEEAQMDAgcAAAAAAAABAgMEEQUABhIhMSJBURMUYQcVI0JDYnGBkf/EABcBAQEBAQAAAAAAAAAAAAAAAAQDAgX/xAAZEQADAQEBAAAAAAAAAAAAAAAAAQIRAyH/2gAMAwEAAhEDEQA/AM4t6lCkqA+NetOawjW8YrOcyTMVEePzQ0TanFqV4/HQGo3jsiUkFwgf41rycLES8w1ksy3zhcEpfskABJ5AgAWqwKrroaZ2TwFypaY/UKf++5zcMZqNJ+yxcckNfSCVrXQJUpSj0kWPAs6oN5KwslxJQVdix7a6R2fvjBT945QzIiJWPWhx1qRKbSByRQSSCSTYvyOtUjvnKDMbrlv+hDKnClPEdJF+etEQssH9DJ6nsNksZxXTTgfbUR0SRSgPz0DWjSbZmSY2RmIKMkpbi3klElBSQhhDgSW3knwbFA9dDRq0XiI3GsaQH3FOelJ5fHnTecg5HGPwXKaUtNBRsFCv5T8+dJtuzIUZx5E9vlyB4OWbQfxWpFPykOTGvkJEvikc6UPbz5rTKW+YEnz0rQ4qHaYj8R8T20n6r7jyWWRx88RVk37338aictKY819lsh1BVQ4m7/3qycpttrN5BMlya7HSoAOJQm7oUK761CdtYHIZDecTDQmfrTvufphN0LSeyT7AVd/GgXDljotUh5Bnv5XcyWt2RpDqJrjLbqW00pDKAUpCaFgD06NdM7Y2vCjbyU7GYTKyWLbS2uQoUlx/qgK7CU1deT6b6PRrOmmVFsXOYDHwJ0fLYwTJkx1LQcNfw2/eu7Bv3H/RpxMzO02ozzeNwK2ZiHEhtx10uIIB9XV/AqvfRo10XKbAKng6x+5dsypr65uBTx/oEICLTV0QCAPi++vOtu3YGM21DzG9fteeSkpVHYQhaQEeopFfBvjZ/t0aNH6LEW5vWWtsqAYuDjxi6024tsOynieytXqV5N/jz0NGjRoopH//2Q==" width="32" height="32" alt="" />
+                                <div class="infos">
+                                    <div class="name">I Wanna Love You (feat. Akon)</div>
+                                    <div class="artist">Snoop Dogg featuring Akon</div>
+                                </div>
+                            </div>
+                            <div class="track">
+                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAcEBQYDCP/EAC8QAAEDAwMDAQcEAwAAAAAAAAECAwQABREGEiExQVETBxQiI2FxgTNCkcFSobH/xAAaAQACAgMAAAAAAAAAAAAAAAADBAEFAAIG/8QAIBEAAgICAgMBAQAAAAAAAAAAAQIAAwQREiExQVEyYf/aAAwDAQACEQMRAD8AXj0V1CiAnn7VZEwVJWHY6senhICtpCvJyfiP4A+laD2h6IubenX5NtbcMhr5iUoOFcdcDuceKXGhtUNvzUQb820RtO2Qo7Tkdl9vzxT5I3qV4BI2Jot1vcX8uKEZHT1c9/uMHGOefsa4NxorQlOTIylNKA9NYc4RwQcnIHXFb+2t2IBL7UdpaVpyFt/EMeRzipjwsb7oiqei7XRtU0tSU9exFSQB5MxQ7/ldxAR5C5l3Lbf6aM5x4HX/AHxRTl057LZtt1OlcBcFyySEkv8ArkB1vqUhKsZIzt/uihqPpm7H4I6Dc0utpS22lav25T3rztrbSO25S9Vv2hqPbTcFNIg+k5vkAKOXnDnCEqIJCRgEY886206kgNPIIuDylk4SrAA+30P/AGr+5XaBc7JLhNznXnZDZTsWseR2PPahWkhTqHxgptHMdGQpVkZe0Rd5OnoYirZTI9FtsjGUEg4AGBnBOKQseIpenXLq/NbUVrLbcZPKgoEZJ58ZPTpzW11jIFjizbTpyTIRp6UlpyayVArSsAbghR/y756keKXbSz7pKDCE4BSreVYUnnnHnj+KSe1n19nRYmOtCllbrY/kevsSu0y8WGVFkLW8qCtKW1E5+BQJxn8H8UVA0dqu26WYlItEWI21MWHVpdc3Y4wBzzgc9T3opyvkq6Mo8yyuy5mXoRQm0qRbfe2bzEXJUkH3QsrKwc4xnGKurDLvUZ+IuNbLTIfCwElC9rn8E/1RRS93W4bFcu3E+pXanuVxkbmXojLLYJISpZJWrPkdayDJcBUpW7cOSKKKiiGy9hQ2/c7yUrWlC2g9hQyoKHGfpiiiimB4lZa23M//2Q==" width="32" height="32" alt="" />
+                                <div class="infos">
+                                    <div class="name">Up
+Explicit content</div>
+                                    <div class="artist">Cardi B</div>
+                                </div>
+                            </div>
+                            <div class="track">
+                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAUDBAcGAv/EACsQAAIBAwMDAwQCAwAAAAAAAAECAwAEEQUSIQYTQTFRgRQVImEHoTJx4f/EABkBAAIDAQAAAAAAAAAAAAAAAAMEAQIFBv/EACERAAICAgMAAgMAAAAAAAAAAAECAAMRIQQSMQUiQXGh/9oADAMBAAIRAxEAPwDLOk7ULCkUuztMSe2Vwc/s0a1pFl3kX6Kd5bjIRIc7Rg4GMAnNR6OYrjqeO5dmdY4+7t3eAM4r1rep3tzfOyzz2lvnckUchC5xwxA8n3rpuqrXsQFj9rOg/EUWHSd9qQuUzBavao0zd8lDtUeRjI8D0AzSG1QXTLlQW8ZGf1XdWmp2th01LcJplrcanvxPPIAVcZOFZRxyPPp81HpF011ZJeHT9Ktp8swaBTGx2842j8fPHHqKz+NQ72fbQh+c9XHqwvs42fT+2yzJuYLwUU4YY9/aimGr3Uj6rcC2eSP/ACYKMAk+o/v59qKlyiMQJnJY5UE4jvpmaBbC6uXcLKibYyCByfQDz5qLWnVox+DCZvxXyeBxSKwuH+3OgQFN642nkHycf6q5Pqv0rMjwhgmNu455x/2nLb1PHwDuP2qi2qce+/qal0n/ABnrh6TfWWtUdTIkxWVtoZRxxjk+58eOeayq7ujdXd5LCioXdikagcDPGP15rQNE60u/tljYPfoRHnarS7e6jDDIw9d4IBB5B+a4DW4zZajdl7numIlI8lVJBAwdoHHBrM4/Ksz1cSfkasP3U5U/yLNRvlkZHaJu8MF29yP7oqIT70CXCBkI4PsaKP8AZtjETUBRjEqQSooJ5HnaDUpuu4pUtyxHLDJoopQ68j6bO57u8oyyK+UQjgnBPx61bv8AU479LV5EVZlgEUrY5cgkKSfPGB8UUURgBZqUsOQRFjyYVyNvAwBmiiiqM5BwIIAYn//Z" width="32" height="32" alt="" />
+                                <div class="infos">
+                                    <div class="name">Woman
+Explicit content</div>
+                                    <div class="artist">Doja Cat</div>
                                 </div>
                             </div>
                         </div>
@@ -272,7 +274,7 @@ Explicit content</div>
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 1 Dec 2026, 18:41:28 (timezone Asia/Kolkata) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 3 Dec 2026, 00:48:15 (timezone Asia/Kolkata) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
