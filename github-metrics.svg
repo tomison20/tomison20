@@ -42,8 +42,8 @@
                                     <rect class="day" x="135" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -51,7 +51,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M1 2.5A2.5 2.5 0 013.5 0h8.75a.75.75 0 01.75.75v3.5a.75.75 0 01-1.5 0V1.5h-8a1 1 0 00-1 1v6.708A2.492 2.492 0 013.5 9h3.25a.75.75 0 010 1.5H3.5a1 1 0 100 2h5.75a.75.75 0 010 1.5H3.5A2.5 2.5 0 011 11.5v-9zm13.23 7.79a.75.75 0 001.06-1.06l-2.505-2.505a.75.75 0 00-1.06 0L9.22 9.229a.75.75 0 001.06 1.061l1.225-1.224v6.184a.75.75 0 001.5 0V9.066l1.224 1.224z"/>
                             </svg>
-                            Contributed to 16 repositories
+                            Contributed to 17 repositories
                         </div>
                     </section>
                 </div>
@@ -61,21 +61,37 @@
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                         <path fill-rule="evenodd" d="M1.5 2.75a.25.25 0 01.25-.25h12.5a.25.25 0 01.25.25v8.5a.25.25 0 01-.25.25h-6.5a.75.75 0 00-.53.22L4.5 14.44v-2.19a.75.75 0 00-.75-.75h-2a.25.25 0 01-.25-.25v-8.5zM1.75 1A1.75 1.75 0 000 2.75v8.5C0 12.216.784 13 1.75 13H3v1.543a1.457 1.457 0 002.487 1.03L8.061 13h6.189A1.75 1.75 0 0016 11.25v-8.5A1.75 1.75 0 0014.25 1H1.75zm5.03 3.47a.75.75 0 010 1.06L5.31 7l1.47 1.47a.75.75 0 01-1.06 1.06l-2-2a.75.75 0 010-1.06l2-2a.75.75 0 011.06 0zm2.44 0a.75.75 0 000 1.06L10.69 7 9.22 8.47a.75.75 0 001.06 1.06l2-2a.75.75 0 000-1.06l-2-2a.75.75 0 00-1.06 0z"/>
                     </svg>
-                    13 Languages
+                    14 Languages
                 </h2>
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 480kb of code in 62 edited files across 50 commits</small>
+                <small>estimation from 1.27mb of code in 66 edited files across 54 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="920" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="920" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="841.9761828130029" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="841.9761828130029" y="0" width="78.02381718699709" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="898.8814610774609" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="898.8814610774609" y="0" width="19.32750737889924" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="918.2089684563603" y="0" width="1.791031543639863" height="8" fill="#b07219"/>
                 </svg>
                 <div class="row fill-width">
+                    <section>
+                        <div class="field language details">
+                            <div class="field">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                    <path fill="#DA5B0B" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                </svg>
+                                Jupyter Notebook
+                            </div>
+                            <small>
+                                <div>26.6k lines</div>
+                                <div>793 kB</div>
+                                <div>97.7%</div>
+                            </small>
+                        </div>
+                    </section>
                     <section>
                         <div class="field language details">
                             <div class="field">
@@ -87,7 +103,7 @@
                             <small>
                                 <div>537 lines</div>
                                 <div>17 kB</div>
-                                <div>91.52%</div>
+                                <div>2.1%</div>
                             </small>
                         </div>
                     </section>
@@ -102,11 +118,9 @@
                             <small>
                                 <div>55 lines</div>
                                 <div>1.58 kB</div>
-                                <div>8.48%</div>
+                                <div>0.19%</div>
                             </small>
                         </div>
-                    </section>
-                    <section>
                     </section>
                     <section>
                     </section>
@@ -129,34 +143,34 @@
                         </div>
                         <div class="tracklist">
                             <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAMEBQYHAv/EAC0QAAIBAwMDAgUEAwAAAAAAAAECAwAEEQUSIQYiMUFRBxMUYXEVMpHRFkJy/8QAGQEAAgMBAAAAAAAAAAAAAAAAAwQAAgUB/8QAIBEAAgICAgIDAAAAAAAAAAAAAQIAEQMhEjFBcQQTMv/aAAwDAQACEQMRAD8A41bX/SaW0Bm/VHnVRuT6aILuxg85yR55PjjirKzl6TlnFy51O3ZSWULBCc+3rxj39zxXPh+0bWIPnOKdYyuD5wP25yeD7nHJrUXEpYAw2HKA/VzoF/qXSUllcGJtR/UMsYi1tEdzc7QxznHjPPNV8Gp9MSWEa36XouWXEht7WIDOSe07v+R/Pjis/dvGSZFcszJ3swByf6qvRc79owAPb+6YyYBjPFTJ8ly7+5sU1DpVtPnYW+oPqDwsFV4Y9gfHBBBzj80VmNlvMrFQybcbt7ZZ/wAccUVzHgcrrcUq+5W9uCqu27PPoPvzTQ6tbLGB37uSOKc8KbFUALuyAcZwPOajJiJ8qQxT19xVAhNXqH5Bfzu40rJMUkJMgB27WOcH71JgjEcoWUna47j6YrwoLWrNjvLZAAxtHrTJGCOR2ufIJ8Z4phaFte5biEdWMGSIyyFVbavIA9vSipVxEWsjOq7EDKhI++Tz/FFHXJwsAQuTGMdX53Ndo3QOiaroNpqV515pNlcTRNI9pKFzEcuNp7857QfHhq83fw/6fs9SSAddaU0D288vzyFYK8ZUKpCOxAffuB84B4yKKKxPtc7uJqa6ltbfDjQ1lf5nXuiM6zsrGKRW2wgNiQAPzllA2+cMDz4pF38O+mIrJrr/AD3Tp9jptjjiTeyvs/0MgORv5BxjYfxRRRhkbiBcOxtVMbd9C6JHoWoywdfWDSW7yj6aSJEknaMuoKj5h7WK5XGchgcUUUUUWfMjtZpt+5//2Q==" width="32" height="32" alt="" />
+                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAMGBAEI/8QAKhAAAgEDAwIFBAMAAAAAAAAAAQIDAAQRBRIhEzEyQVFxgRRhkaEVgtH/xAAYAQADAQEAAAAAAAAAAAAAAAAAAQIDBP/EAB8RAAICAgEFAAAAAAAAAAAAAAABAhESITEDBEFh4f/aAAwDAQACEQMRAD8A8q1qs7SS63BPIqPknAFZfOq3TLQ2OhWl3LgNcTl493C7lGFLH0ySeeKqKLjBytrwTphgTU+i0pNsJdhkA525wTj2p+r6TcaZI3UxJB1XhWZPC5XGcfBU+zClS2FzA69eF1OTkEcgA4JNUdxZTzaFfo7MwjKXK57jjGSO4yue/pSjByehUqyI6iiikSdFXmktqulWFjG1/BLZ3Ks30joZgFxySoHb2+9QdWGh3Tfx+nzRPJ1YnmtmwfDuXcpB8jnP4q4NJo6+0ayafP0JtG1kyLNZ2rC3kkJQAhQvIHKEnaM+R+adNpFxcPOFu2hbazTwuSJTtUk7/UY7Ht7VJyTXEUxEjuGByQSf3VRrGsXcdhCXcC4ayEbswyziU5OP6Koz/tNz59meXTSla2RpxnjtRXKKzMDta7K+ns2UwvgLIsu3y3L2P7P5oooqxxk07Qq5lE11JIQQruWx6DPamajeS39288xJZsAfZQAAPgACiigG9mSiiigR/9k=" width="32" height="32" alt="" />
                                 <div class="infos">
-                                    <div class="name">Push the Feeling (feat. Big Narstie)</div>
-                                    <div class="artist">Nightcrawlers &amp; John Reid</div>
+                                    <div class="name">Am I Dreaming</div>
+                                    <div class="artist">Metro Boomin, A$AP Rocky &amp; Roisee</div>
                                 </div>
                             </div>
                             <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGwAAAwEAAwEAAAAAAAAAAAAAAAQFAwECBgj/xAAsEAACAQMDBAEDAwUAAAAAAAABAgMABBESITEFE0FRYQYigRQVkUNxodHh/8QAGQEBAQEAAwAAAAAAAAAAAAAAAQIAAwQF/8QAHREBAAMBAAIDAAAAAAAAAAAAAQACESEDEjFRYf/aAAwDAQACEQMRAD8A+fO1bQxRSNMJpDgtENsZHv2DWU8kOs9qM4YbjGMb+N/VNWsyG0uXuMOShVdgW1eN/Xz+K6F1FxFJbxqrKOVIwCBjzQsoOTC3MCTEyqXVkbCjlW8Zzzjmq9507p0CQ3C3GqK4R2RdJGlgAQvPv7fXzU2bsvDEGBS4DEMyp9pX2TnJOf5FMCKWKO5iEAfKqQyrq2xsc+M8/wCqdCBVfiNz9NiH0xJKEgE8FxiSYSscqdlAAGD/AHz4oqPIpWAjQwK41bnb8Giq2GM3tezb3kHcjSSMOpdXOxGfPxW/XpLWa5Y2ccSwqP6bHckk53/ilLaTt3CzSDVpYMMrnJHjHqqPQ7GPq2qJpBDLbqD3CAVZcnII8n88VHp+zkvbqBJgkDKIIIyGeTI1HO2MAevJpq2nuLAXEZU6s4PPPsU9b9HDT3t3Z3cEi2ZEudwAvIJGOM7YHGc0jDJPKAv6oa0YlEZSQTtjSfnHxxWa6Qrdq6TjvSXHT7ma41SOWVe4+58bZ/FFUZruaH6Ye2urAiW4lMi3RUDY4yvG2dOdjRQh9zWVwyRbeS3NwBdqzRg76Tg/9/xW9lfT295NP0/VD3dSmGMnOjnnHjHNFFJyD1jEkrfpbZHjeNG3aRmIDIxzuF2x5+cUrA8Ud59uprdGDHQxGsA7/IGPyKKKleSmpPW9Q690fqUaWn7IbdYdRGm6eTKgEbA8UUUV1/JZ2eh4aVa9J//Z" width="32" height="32" alt="" />
+                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAYHBQQD/8QAMhAAAgEDAwIEAwYHAAAAAAAAAQIDBAURAAYhEjEHE0FRImGBCBQVI0JxJTKCkZKxwf/EABkBAAMBAQEAAAAAAAAAAAAAAAIDBAUAAf/EAB8RAQACAgMBAAMAAAAAAAAAAAEAAgMRBBIhMRMicf/aAAwDAQACEQMRAD8A99q1VnuFDU2xKWlho3kEiqKk/EcYBGW44PprD3ZvW6QpPQ7Ut9AbTQMaTza34/O6cghV7EA8ZPfUHFO6mqPUTGmel1zjOe4OqG16FRQW2qeWqY08DRfdXfEUvJOSmCCct3/bU3JqKIRvCx9ewu/7Oi3U1q3VM7XClNir4wDKKSPzIpeo4DKpPHOc4PHtptk8HZp6YJSXyArnqHnQMv14J51m+FE1JXLMs1whauWVQqzInUyYLFV4HGR7dz6ao1traWnvk38QdmKhmiYfDyMgA9uPl21wAa+MRnclbjX0ZMrn4U3ahqoIpLrapJJ26YYzJICx/wANGr0KikanepkeJTApfzHAzH8+e2jSm7GV9JlWrw12/s3ZNNS3Cgp7nOWD1dTUoJF8wjkqp4A9O2cd9JfiLRUEk6U1Ra0qLTUpiKogODFIRgsnScA4xweMj21bbPeLfuywLPTyJJDMvLA9vXI9vr9dTG4b02pWUNytizusBDxxztH0pIRkAqwOMk9sgamta3bbNDEHX5uROKkoLRUvTWuNJVhkYR1jhTKwJHJYAHHB49tNVgjNReRDyVb8wgduk4JH+xqdy10cMrOXCuffTrtmur6hoYbVSCScKDLK4wkSjJyTqnKoROKvb2PG+4/w7bz39I3atgZYWRDgSo7AFHHqB6D0+p0azftA3Y0GyqG3IzJU1cqyP0t0lQv/ADOjRcfEZKbsQb5vxuhiv4S7mrpdtXnbFDK8c00Xlq456Y3/AJsex5I/q+WmCLwcuiGaM3KCBgB5cbnqB4/Vjto0aHlW628nnGXpOWz+FtxpbjM1RDBLVujR9SRsVjz+sMR09ufT++te0WdKOsjoJpXitVkU1Vc8cZL18q8sPcxoBz6E4HOjRoD9vsNsmyRrxU3bJvjdFVc6dJUoY0C08L940Bxk44BJGT++jRo1pUqVNEjv67Z//9k=" width="32" height="32" alt="" />
                                 <div class="infos">
-                                    <div class="name">Surround Sound (feat. 21 Savage &amp; Baby Tate)
+                                    <div class="name">Motion Party
 Explicit content</div>
-                                    <div class="artist">JID</div>
+                                    <div class="artist">Bossman Dlow</div>
                                 </div>
                             </div>
                             <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGwAAAQUBAQAAAAAAAAAAAAAAAAIDBAUGBwH/xAAqEAACAQMDAgUEAwAAAAAAAAABAgMAESEEBRIxQQYiUWFxExSRoRWB0f/EABgBAQEBAQEAAAAAAAAAAAAAAAIDBAAB/8QAHREBAAICAgMAAAAAAAAAAAAAAQACESEDMRJBUf/aAAwDAQACEQMRAD8A5aNtsoDJCSerNCrEn3JFRZNhRnLWFz2VQB+BWlKhlOMUlPK1iL+h9a01fB6mxDkM+5mn2dBa8Yqt1ez+e6KARnpW7ZFc9Bao82kBvgW+KopY2SSHyc63Bp4x9ORYAp7rAin8gXorWbhtSyA4/VFZnhrnWoGsv1NeP0J9KBa+DT30SUwym/vY1TslKqOSWWj8Pbtqtu/kdLo5ZNEFLGXAAsbHr8VXI4cgDNT5vFO5xaGPRJJJJpIbGLTE8EUheObZzb4vVJtLFdCn3BJlLNI9uiliTYd7ZtXhZHDFuyskSxq3oDRS9MyzngWDPixXOPf+6KemGRQc4F70+kicwEHn7i/x2ooo1hIl+E93ilvwazcWvxPcEH27Gl6SGASSzkySvxukasEBxbJPwP3kUUUOauaMrRxYZHjkvJLFJDKLEq1xxvn06g/7RRRXGwWTZ//Z" width="32" height="32" alt="" />
+                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAYEBQcCA//EAC8QAAEDAwMDAwIFBQAAAAAAAAECAwQABREGEiETMVEUIkEjcRUygZGxM0JSYcH/xAAZAQADAQEBAAAAAAAAAAAAAAACAwQBAAX/xAAdEQACAgMBAQEAAAAAAAAAAAABAgARAxIhMRNB/9oADAMBAAIRAxEAPwDJbJpW4WV96RHjRrhdWW+o3GI3bE5wVEZGTk/l445pmlJVbLVBjaz0lGbRdkqUmQw5tLXOASk5AVxwMg1YaveRbL8qRbjFTIiLHXCmirahQ929GfcSR3z8gVD01qlNohPwIXRU7OUFJkIddW22nJz9NwZQec8E/eoSxbs9VcaoKBmKXNCYt0kMNnehl1SEqPcgHApjj6anT7C3c0ORmmXV7EIedCCrHcjcRn9K1PW9ltWlrW0/o2LAenv+91+c31XFk8/TKgW+Tn2jmkC33VvUzDCtQtuSEM/T3eo6aEqK89uycpOB2GRTvoStiTDAA+rfsXrhptyHH3GVFdlbsCOw4laseTg8UU56yuGn1wpkyy2NiG5KaCBuf6i2sZSeAdvOO45896KJHZhcDJjVWoTvWlhnS7whNrU9hpnphLoIdVzk5/yJJJOfv9urbZJlvszs2XEu0manqR0sR8BTA6RUkqwkkgnGe2B8mtduGo48xqI8xGjvdM7nHB/UHjbjng8/9pYL8F3WNtkKKvTOSwlyOSopUlxvZwjsTlXJJ4HFLUNdGNd0IscMTY9hjvPQ1rukpMVwRluQsnYTgFWDnjKh3HYqqM7o1cOPep8JxTcNXT9MwoblPH+7t4J47E/A4pytEiN+Bwos+8usuOR1I6AWG0hG9QQMAbUjCfPH7VWTL2LcuVbo6mnlMvMh0OJSFuAbyTuA9w2rSPH80bihyJQ2RcVtHWheqJ3oLu5KWwUlsFJJKFEZHJ8YzjtRWoSp9qg2xiVAUlUv6a1bl8rCsE5xjdxxk5x5oqcu985H6qfezEIOp3Yak7jkYzhK9v7kfxipTutVLSAWz1B2c6pyD8H70UVdUhuVq9USFTN+cI2BGB4FeaL/AB0r98IrV8qDxT857AfpRRWaj2FuaqSzKsqbS5JjvuMXJJIQxsKhjIH5z/rmiiiuKiYGM//Z" width="32" height="32" alt="" />
                                 <div class="infos">
-                                    <div class="name">The Less I Know the Better
+                                    <div class="name">Shotta Flow (feat. Blueface) [Remix]
 Explicit content</div>
-                                    <div class="artist">Tame Impala</div>
+                                    <div class="artist">NLE Choppa</div>
                                 </div>
                             </div>
                             <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAUEBgcDAv/EAC8QAAIBAwMBBwMDBQAAAAAAAAECAwAEEQUSITEGEyJBUWFxFBUyI0KBkaGx0eH/xAAXAQEBAQEAAAAAAAAAAAAAAAAEBQEC/8QAIBEAAgICAgIDAAAAAAAAAAAAAQIAAwQhERIUMRMiof/aAAwDAQACEQMRAD8AdWjpCHVFMmOeeo5xUqHa/wCpwpPlSjvNr94pO7PBx5+9TtMaWa5aMktFGpdwqnJyPxGPelvYEBYwFdZchViXWr+y+6RsnaWCwjttrPbmHeZjnJyeoGOKskUsN1Cklu4KEZBIIGPXmletpq+nD6vR7aK6hiUGe3kbc5XnxI54JAz4SKhDWbe/v7q1tEaHbMN0bDxBWGVPx/qi4+R8jH8j8qgJWpA9e45uERs7Tnj+tFTojArqiqNqjGcUU0GTiolRluIHli2nJHOfTFKdW1a4WSOzKpa6f3pEsoXxMPyB3DkZHHGOnNe4gACWIxjnjrVU7Z6xc/SLpSOwtmZZpB8ZCjPkOScUDKxmcHcXiXKrbEvd9qXZ1w1k2qS96w7wXALFNwIypI9QcZ/7XDQ9Qs7rSjHG0cl1a3DbMEF2j2ggjocdeo8qyXTNNS+SaSaWWGFOFZE3Et6fFRZYZ7W4kktXlKRYZZQdrYzgHrkHIoleJ0PPMbZcbFI4m/WkndyNKqNt8WcefQ8mis67BdqNZurua0vJ2uLURHdJIPFH6cjk88Y5oqtSv1ku3TcQh1WOaY28hTdtP7geB7A1Xu0kiMV2bt7ncxPngYH+aKKnK7dwpOpVNSLX2A3O+jx3f2lWhuY4YASx3qTzn2U0k1KR3uX7yUSnP5DoT7cUUV1WxZiCfUx0VUBA2ZeOzOmGzsollkMZmYGXw5+B/A/vRRRQfJtBPDR3iUkAlQZ//9k=" width="32" height="32" alt="" />
+                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAUCAwYEB//EAC0QAAEDAwIFAwIHAAAAAAAAAAECAxEABAUSIRMiMUFhUXGRBjIUFSRCUoGh/8QAGgEAAgMBAQAAAAAAAAAAAAAAAgUAAQQDBv/EAB8RAAIDAQABBQAAAAAAAAAAAAABAgMEESESFDEyQf/aAAwDAQACEQMRAD8A80bYIBMGauaYV1gzWgGPP8T8VYnGmUyk6e+1ehWRR8sUvSmxGhKtXNNScbmSBTtWM0ulKVJcHUKbkpI6Hf3qQxq4+w/FSuuFkexZVljrlyQgSzI3op7+XrSd0miieRAe4R6LYYUOETaKk9JI3py1gGyN7YfIpdgspcX1wgtWDy0rQeHdOK5UmOyR522NO1Xl9bMpRkHrVD6nEphuRKf9M0n0X398M2V5KedZl7nD/gMjcfpiWmXEXOwEcNfKvzsoE+K0pwCO1uCfcUzvrJu+dZU2lCzoW25xkzqSoDp6EEVUrJM4u1at7y8ZQppOhSyOZUDsPWPWl9WjQpNRNt2WicU3+CG9wZAJTaEx5FFd2Y+oFu2BfxLZuBuOHpOodwdvG9FNqrtDj5MMstCZj765Xa2DfBbcx1shQUw3qlbh7kz094rmxTtw3lX3bxOuZ1JeVI3GwmNjO/YiKKK7qKaJ6n1Hecna4Z62CbxTSFqLpbacK0iD+6ZmR081C9zmOv8AIpdtMch9RWNbjhOoFU82npA8n+qKKipj9gnJ/AuvMqcXmVshVsD9j2lCgFie0CBt7b0UUUSimUf/2Q==" width="32" height="32" alt="" />
                                 <div class="infos">
-                                    <div class="name">Mexico
+                                    <div class="name">HIGHEST IN THE ROOM
 Explicit content</div>
-                                    <div class="artist">Shotgun Willy &amp; Yung Craka</div>
+                                    <div class="artist">Travis Scott</div>
                                 </div>
                             </div>
                         </div>
@@ -213,7 +227,7 @@ Explicit content</div>
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/>
                             </svg>
-                            20 Repositories
+                            21 Repositories
                         </h2>
                         <div class="row">
                             <section>
@@ -274,7 +288,7 @@ Explicit content</div>
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 16 Dec 2026, 16:08:43 (timezone Asia/Kolkata) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 17 Dec 2026, 09:28:22 (timezone Asia/Kolkata) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
