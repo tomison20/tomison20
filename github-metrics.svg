@@ -37,9 +37,9 @@
                                     <rect class="day" x="60" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="75" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="90" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                                     <rect class="day" x="120" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
-                                    <rect class="day" x="135" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="135" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="180" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
@@ -143,33 +143,34 @@
                         </div>
                         <div class="tracklist">
                             <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAQFBgcCA//EADEQAAIBAwMDAgQDCQAAAAAAAAECAwQFEQAhMQYSQRMiFVFhcQcUkSMyQlNiobHB0f/EABgBAAMBAQAAAAAAAAAAAAAAAAQFBgMH/8QAKREAAQQBAgUCBwAAAAAAAAAAAQACAwQRBSEGEhMxQRQiFSNRYZGh4f/aAAwDAQACEQMRAD8Az2io2qpWUMEVVLM7AkKB9t/+6lKyyR2yleouEsvaM4RE9ze5V2BO+SwwPI340pQVM9IXEDoveMN3KDsDnz9RnTbXCreMtHWyJEW7UPb6YJxuOOdOdRittmDWSBjT+T+ljWdCWEuaSVIQdP0xx3f1ctnIBwT7Sfv8yNe3wClXCywqOPcJDjO+fAPj++2kun1a517QVlVUuSuUQM3vI5434+WuerbLLZq5EcSKkqkr3tn74+m450sFGwbPppLBDu/b+ph8sVvUtYMfTO6jr3HTwyQxU8SxyKgMva/cO474z9sD76NJFdGqeCk6JgYTnHkpK+UPcSBhPSU4aNlzjII1bbqKy49JUrV9RHPTUkYKR08IiCvx6pYEnG4GDjJ1aOj7db7d081zr6VamSR/5YdlXOBgH9dQ9ll6dvXU81HZ7bBHbgwmqZQhBY7nswThQSCWIHAI86nOIeI4JbfLFESITufBx3CZ0KTo4ve7d42+yzn4tVWlTcaVJmVWUKkQw7Lndtx+gPjnVpa5XXqq4wXOS1RUNDHEVElQ472XnLKThQMZzjO+3OrNfrtSVHVdUYVWdI1jijaA5D+0OcEHGxbVVvt2kqYZKOmwlN3EsqDZj/kjQljUPicjbIZyHCXSTz0ya4Htz3VIvvVVFV9R0dLa3eakQmN52QJ6rMRwB/CDxnfnRp6z9DBC13rIni7GHpxNt3HP72OR/s6NV+gwzTVssfsD5WNi1HI8loytAlvNFaaWBPhQmrnk9AJjtFQGIILNwcY87jxq89MdIW6xU3q08b/nZcySvI2SWbwfoM40aNcx4pBr3enGdnO3VXpjurGC4dgFg72q+xfiNfGrGmhjkqpsOF7Y5CTyo441pVnttvobc7ymJMKf28zAYPjc7DfRo02sDphob5AUXrD3GblztlL3S/2uQLD8QoXMxC5WpQlSfoDvv8tGjRoqrenqs5InYCHbXY0bL//Z" width="32" height="32" alt="" />
+                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAMGBAEI/8QAKhAAAgEDAwIFBAMAAAAAAAAAAQIDAAQRBRIhEzEyQVFxgRRhkaEVgtH/xAAYAQADAQEAAAAAAAAAAAAAAAAAAQIDBP/EAB8RAAICAgEFAAAAAAAAAAAAAAABAhESITEDBEFh4f/aAAwDAQACEQMRAD8A8q1qs7SS63BPIqPknAFZfOq3TLQ2OhWl3LgNcTl493C7lGFLH0ySeeKqKLjBytrwTphgTU+i0pNsJdhkA525wTj2p+r6TcaZI3UxJB1XhWZPC5XGcfBU+zClS2FzA69eF1OTkEcgA4JNUdxZTzaFfo7MwjKXK57jjGSO4yue/pSjByehUqyI6iiikSdFXmktqulWFjG1/BLZ3Ks30joZgFxySoHb2+9QdWGh3Tfx+nzRPJ1YnmtmwfDuXcpB8jnP4q4NJo6+0ayafP0JtG1kyLNZ2rC3kkJQAhQvIHKEnaM+R+adNpFxcPOFu2hbazTwuSJTtUk7/UY7Ht7VJyTXEUxEjuGByQSf3VRrGsXcdhCXcC4ayEbswyziU5OP6Koz/tNz59meXTSla2RpxnjtRXKKzMDta7K+ns2UwvgLIsu3y3L2P7P5oooqxxk07Qq5lE11JIQQruWx6DPamajeS39288xJZsAfZQAAPgACiigG9mSiiigR/9k=" width="32" height="32" alt="" />
                                 <div class="infos">
-                                    <div class="name">OK
+                                    <div class="name">Am I Dreaming</div>
+                                    <div class="artist">Metro Boomin, A$AP Rocky &amp; Roisee</div>
+                                </div>
+                            </div>
+                            <div class="track">
+                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgABAAIDAQAAAAAAAAAAAAAAAAQHBQYIAf/EACwQAAEEAQMDAgQHAAAAAAAAAAEAAgMEEQUSEwYhMVFxFBYiQQcVMjNSgaH/xAAYAQEBAQEBAAAAAAAAAAAAAAAAAwQCAf/EAB0RAAICAgMBAAAAAAAAAAAAAAABAgMRIQQTMUH/2gAMAwEAAhEDEQA/AOVFZf4YWA3TZ4vvy5/wKtFtfQt51WxKxri0nDgfQo9HqLF660m4dAnFurNE1w+lz24w4dwD6H3VIrobWpLN/SeKnHM99+u18tfeAwuiBAl893YDsk47/Zc/24zFZkY5pH1Hyo029ieTuypw9RHREViZ6p+j3DSvNlGPBHlQFLdp9xhG6tM3PjLCj2dRk4tNF66bDP8AKvxdiQw3oKsra9Rwy6w13gs/sn3VGXLT32JN7WEdxjYBhbjV17qirplPit8basLoYRsHI1pIyO7fPb1WoT09QsTySvrTve873O2HvnvlZqKZQbcvpa3kTsxlmPREWkzhERAZ/i6c+XOT4rUfzzb+1xt4c7v5Zz+nv7rAIiAIiID/2Q==" width="32" height="32" alt="" />
+                                <div class="infos">
+                                    <div class="name">Money In The Grave (feat. Rick Ross)
 Explicit content</div>
-                                    <div class="artist">Joey Valence &amp; Brae</div>
+                                    <div class="artist">Drake</div>
                                 </div>
                             </div>
                             <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAcFBggEA//EAC4QAAEDAwIEBQMFAQAAAAAAAAECAwQABREGIQcSMUETIlFhoRQycRYjJFKx8f/EABgBAAMBAQAAAAAAAAAAAAAAAAMEBQIG/8QAHhEAAgIDAQEBAQAAAAAAAAAAAQIAAxESIQRBMVH/2gAMAwEAAhEDEQA/AJ+waM0g9p/R1yl2m3pftdrizJbZaH836loto59vMQ6nO/ep3WWj9PQGpLtj0zaZeoWYcp2324sDkkKS8AVFAxzlKcYHvWc2742xcbOyLRBWptkMFS+Y84GNyM4ztse1eWvbw8xcY84W6CWVqylCkq/aIGcJUCFAH0B3NMNWQCcwC2BmCxv8QdH2mJw/1NPdg2KNfFxYLrZj28xVxwXuVRLalKKCroQMDpkd6Q7WnUuNFUiS87t0ThI+Kcl+YjDgDepMeEww66wy6pxtBBVzOtk7nf8A5VkZ4N6es1lalv3O6vAhtoIXKjsjztpX1cCRkdMZz80KllYZYRr1+c0trnuIhv0/BYhKU3GRz4+5XmPzRTS4haWhWK12t2A8+4idGU8Q8pBKd8AAp2O3fJB7UU4NSOScc56YrpDJGorSN/MVdPxVg1PaUz7SptYUCkhSSnGR2PwTUZPTy6ksuO/N/lXl5tKo4J9K3rsrCDRwtisfwSe4AX5y4Xl/S0lxEm3MQkFTb6A5h0fcPMNxsOvTFMPXUK9QoE2farl9eyqWh96LIisvhOyUK5ApOxCRsAfX1NJLhncPA4v22LFaEefJbfaeXkgOjwiUKHbt+c1pWJFXFjCPJeL3jpUpRJ2SMdABtiplSkDBGMTpr2qtOwIIMXesr1LhW2Xa574KTEUhsKiNY5VJOwKRlPpt39qKgeIcz6118hsoMdstqV/ZQJyfainUAKgyJeNLGUfIjtTXFca7QXIIQ9JitqUpJ6J2zv747da5rjrDUabYh5ZjsIcUUp5WvN09yaKKXvucPqDGPJ5q3pLsOgTr4P6guiuKFhkOOrluIccCUrOeUKQoEjG/Q52rXF/uM2DBC3fDU48BGbA2UFnfOMnOR260UVjJOeyj4kUqOfYsuKEJ/TtlcnuNrkMutJU6pKgMOHqNz/maKKKdTqiSPYoFmf7P/9k=" width="32" height="32" alt="" />
+                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgABAAMBAQEAAAAAAAAAAAAAAAEDBQQCCP/EACIQAAEEAgEEAwAAAAAAAAAAAAABAgMRBBIUExUhYQUxYv/EABgBAQEBAQEAAAAAAAAAAAAAAAABAwQC/8QAHhEAAwACAQUAAAAAAAAAAAAAAAECAxExBBJBccH/2gAMAwEAAhEDEQA/APlUAuWCRIuorF0utiFUt8IpBNKWNgkczdGrrdWNoql1wikAFPJJoYGQyulkyObF6SzPBKna0a4crxV3I3kx8HkoizLx6vqV5uji+QniS4sR7li/Rwbu11vweTOcentvZ1ZetVS5iUt+fnogAGpwAAAGhw8XtC5XcIuVtrxNHbVf3tVezPAAAAAP/9k=" width="32" height="32" alt="" />
                                 <div class="infos">
-                                    <div class="name">Sure Thing (Sped Up)</div>
-                                    <div class="artist">Miguel</div>
-                                </div>
-                            </div>
-                            <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgAAAwADAQAAAAAAAAAAAAAAAAUHAwQGCP/EACwQAAIBAwQBBAEDBQEAAAAAAAECAwQFEQAGEiExBxMiQRQyUWEjJTRScYH/xAAYAQADAQEAAAAAAAAAAAAAAAACAwQFAf/EACsRAAEDAgQEBQUAAAAAAAAAAAEAAgMEERITIUEUIjFRBSNhgeFCkaGx0f/aAAwDAQACEQMRAD8Ae7v9PrhZxX1Nwejngrp0ZqmNhFh8ED4sPj0vkse/vTr0xv8AQ7Yq7pQPHCtmWoCTXJ8Kzy9IrMc8ShAXGP8AYHsHpPuXegrZLsu6rTcamkapNKaKGvTESB8ZMPWGXCtzyTkgjrU+3BuStutjqLJApjpaRCYoljZXkdIyInZieIwZAcqFDMPGuT1chAjLuUbKmi8MzfMY3exO59BfroE/3Ju63VU9NaJZGitdVd3xUSNy9yB6hHJRR4AWNf1fZOqd6ubrsq0NplNdWNSSe40M9smkBVwUHImPzxUscHPf1rzrVfkzj8kU0j0VLUzPDM1M0jMsYjLFGAyCGceeiT30uqJv7blLtqq22n49bX0dz511RCCyIhDIUjHHtSBJxBznIGpozIOouqGQQSEsLsJ2v09+y6mTdRtuz4LjDmrsU6NSzyw05ko6WHkFDPE5BMmSo4gjPJiRo0+2lLYKq61FqrKNY7ZTf48FXIWiBHEDKFuGT2cccDGQTnRqrAeyzi4d1N933qOuokliEP8AcITKtVPEq1FYvwYsQhKr+kHB7x+2vQKU9PVbBEMMSy072/EcfHkGHt9DH39agMtwg2fatyWtY4rnxiNHBOyciFDEcjheiQSWOcDAP8ankvvRxs8N1q6BbhRNHKGmlxEzPGVHHA8KvLA7ww6GdJc5udbuFaJbU7YfqBJ+4H8Taw1O6Ws9AlXJdqGgp6mnlqmlFVBB2rgxniVYD5Hlw8kDH1qzeqcletNYrhbpxW0y8DHBEeK+2V8+4+cliPJ7x15ydQfcs16q92Vq7eu9fX0MCu8ck/LBSo4xsWU9AqWY/sOOR0NPNj26tuwp/fnqQwpwKlA7Kg7ccOOSveQfHnxjGip35UrQ3UH8fCpqYeNp3SyDC9o1Ox+f2u823ULcLz7cJ/IqqiVZI6ecf04gQicXx3jlk4B/nRrb9Lqest29JfdqM0McixojIpPBhgDl5xzwfP8A5o1dUvc19uiwYAC26yepe37pSXue52yYOaip9uOGSN1HJuRbyMN8VPyDdfWNZ9nU6bht1NRtWQm51LSTNRSwK8dGUAJd18uWcxnlkZXCjGDo0aDh4ywS25k0vOZ7LZf0mmeWMx1Vs94OxkzbXMZ8YAUzfXf/AHOt2522tpQYIaEwwUyLCphpTGkrDy4A6GSSfJ60aNLpwIn4mhFU1U9THhleSB6rmdqXG41G7r6kNMa2ipZY6AoIpQICqZYsQngl8+Qev270aNGjdM4nVJymgCy//9k=" width="32" height="32" alt="" />
-                                <div class="infos">
-                                    <div class="name">HELICOPTER
+                                    <div class="name">Love Me (feat. Drake &amp; Future)
 Explicit content</div>
-                                    <div class="artist">A$AP Rocky</div>
+                                    <div class="artist">Lil Wayne</div>
                                 </div>
                             </div>
                             <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwb/xAAfEAEBAAICAgMBAAAAAAAAAAAAAREhMUGx8FFhcZH/xAAXAQEBAQEAAAAAAAAAAAAAAAABAAIH/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/APS3Fyv9SW7WsuhtS3jpIS7O8dCon6LjIi5z3bXlzmdcN52U1Gup8sTLU92Kl8iQScJeGwNNXbQAVZd/QCD/2Q==" width="32" height="32" alt="" />
+                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAYFBwgCAf/EADQQAAEDAwIDBQMNAAAAAAAAAAECAwUABBESIQYHMRNBUWGBCDKRFBYXIiMkNEJxcpKhwf/EABYBAQEBAAAAAAAAAAAAAAAAAAECAP/EABYRAQEBAAAAAAAAAAAAAAAAAAABMf/aAAwDAQACEQMRAD8AdY9kqUBjem+PaWlKQAKi4m2Bc2ApptWdPcc1i8Q2T72K5esQ4npUmhokbA+tdLKUYSpaQVbAE4yfKsCRORGWzpKt6Ka75kKQQQKKGKir+2h7G6kLxRSxbpKlY6qPcB5k7UrW3MaRdwt9draIWnUhtu2U6QMkYJ1DfbwqtOJOb8FOWpsrmMlRYKOpAQtCFKIOytW/w6frSr85IFZHYtzif3PNq/wVcgrQD3MB5hlbqpVOlCSpX3A9Op/PVecS8Wy/FsgzKWLIftIZtNy4r8OrTqKioJyrPueOfKq14g4gsn7JDUe3JJKsh3tnE6VDwGncf3TVDTcfZcruIF3CFm8v1NsMAoyNCSAd+7JKqwagg56P4lhmZOKeLtq7kbjBSodQR3EUVXfs5IT9GofL4Wq4vHVlI6N40p0/AZ9aKiqY5Pat4+yPq2amI6XDHyNu4jGLhll4uOAoIU4MEaSc9N848aKKsJa4nrJ6dtXo6DYtrfZtTa0as6iMnrjOKZpC+ZE+1Gu2aU24aH1Et7ac0UVhVhez1JPWURPxXYvEWt9rCinbChjA/hn1oooqLqn/2Q==" width="32" height="32" alt="" />
                                 <div class="infos">
-                                    <div class="name">Princess Bubblegum</div>
-                                    <div class="artist">ilyTOMMY</div>
+                                    <div class="name">tv off (feat. Lefty Gunplay)
+Explicit content</div>
+                                    <div class="artist">Kendrick Lamar</div>
                                 </div>
                             </div>
                         </div>
@@ -287,7 +288,7 @@ Explicit content</div>
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 21 Dec 2026, 08:44:23 (timezone Asia/Kolkata) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 22 Dec 2026, 10:26:01 (timezone Asia/Kolkata) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
