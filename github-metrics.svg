@@ -31,9 +31,9 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 11" width="210" height="16">
                                 <g>
                                     <rect class="day" x="0" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="15" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="15" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                                     <rect class="day" x="30" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
-                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="60" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="75" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="90" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
@@ -143,33 +143,32 @@
                         </div>
                         <div class="tracklist">
                             <div class="track">
+                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGwAAAgMAAwAAAAAAAAAAAAAAAAUGBwgCAwn/xAAtEAABAwMDAgQGAwEAAAAAAAABAgMEAAURBhIhMUEHE1FhFCIjMnGBCFORof/EABcBAQEBAQAAAAAAAAAAAAAAAAMEAgH/xAAeEQACAgEFAQAAAAAAAAAAAAABAgARAxIhIjFBBP/aAAwDAQACEQMRAD8An/jnc3LVoOXIjuKbeGAFpAzg8YyaxC/IU46pSiCc5rfGv9Ns6u07Jt/xHlKwoBYTnCselYTu9pfhXl+BtLjqHC2MDqc+lS4aBNxnsgARZytQSnOa5OMra+8GpqvTqLJamnpeFXB05KP60+n5pHcmStO7b8pJFaXOGPHqab52Qcu50W+8MRLU/DctECS45uxJdSrzEZGBgg4469KKXqZwOlFPqECp6I2c5euHzZIkK78io/qrQ1ouEpN3ZgMC6RwpSVhI+pkd/fPOfantl5nXTv8AW9PzTaoXXUKMdHKkETGOrQYiLgqYjbNSoIQhRyW0nOSffp/tVxKmF5CG0FStnH771fn8nLC9arg1eIMFTsCenbKUnOG3E9MkdMg9+4qlZ9jdta40lptTrDrKX0LXgJKSAf8AmcVzAoxim7lGdzlNr17FMkLRFb42pPT1V7/jtRRNl/EEOOYyrsDnFFVrdbiSNV7Ga68RNI6jiuSbrZL9fpZkSVKMCKtSfKQQo4Tg8gYA6DrSXTl11na74mfI03qeY0mOGRFfkqKArgFw8EKPBPtRRRqbG84ZZ+kb1cNSx5zd+009am0bUpblHeHwQc4BA6Yqj/HHwtublwjybJGU9blHyU7HMIjJJ43JI4SM/cDjHXFFFDk4nUPI2JiQV8MomfZ37SlRuLSm8KKUoPBWQcH9ZFFFFPgcuuozOdAjUJ//2Q==" width="32" height="32" alt="" />
+                                <div class="infos">
+                                    <div class="name">Timeless
+Explicit content</div>
+                                    <div class="artist">The Weeknd &amp; Playboi Carti</div>
+                                </div>
+                            </div>
+                            <div class="track">
+                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAMEBQYHAv/EAC0QAAIBAwMDAgUEAwAAAAAAAAECAwAEEQUSIQYiMUFRBxMUYXEVMpHRFkJy/8QAGQEAAgMBAAAAAAAAAAAAAAAAAwQAAgUB/8QAIBEAAgICAgIDAAAAAAAAAAAAAQIAEQMhEjFBcQQTMv/aAAwDAQACEQMRAD8A41bX/SaW0Bm/VHnVRuT6aILuxg85yR55PjjirKzl6TlnFy51O3ZSWULBCc+3rxj39zxXPh+0bWIPnOKdYyuD5wP25yeD7nHJrUXEpYAw2HKA/VzoF/qXSUllcGJtR/UMsYi1tEdzc7QxznHjPPNV8Gp9MSWEa36XouWXEht7WIDOSe07v+R/Pjis/dvGSZFcszJ3swByf6qvRc79owAPb+6YyYBjPFTJ8ly7+5sU1DpVtPnYW+oPqDwsFV4Y9gfHBBBzj80VmNlvMrFQybcbt7ZZ/wAccUVzHgcrrcUq+5W9uCqu27PPoPvzTQ6tbLGB37uSOKc8KbFUALuyAcZwPOajJiJ8qQxT19xVAhNXqH5Bfzu40rJMUkJMgB27WOcH71JgjEcoWUna47j6YrwoLWrNjvLZAAxtHrTJGCOR2ufIJ8Z4phaFte5biEdWMGSIyyFVbavIA9vSipVxEWsjOq7EDKhI++Tz/FFHXJwsAQuTGMdX53Ndo3QOiaroNpqV515pNlcTRNI9pKFzEcuNp7857QfHhq83fw/6fs9SSAddaU0D288vzyFYK8ZUKpCOxAffuB84B4yKKKxPtc7uJqa6ltbfDjQ1lf5nXuiM6zsrGKRW2wgNiQAPzllA2+cMDz4pF38O+mIrJrr/AD3Tp9jptjjiTeyvs/0MgORv5BxjYfxRRRhkbiBcOxtVMbd9C6JHoWoywdfWDSW7yj6aSJEknaMuoKj5h7WK5XGchgcUUUUUWfMjtZpt+5//2Q==" width="32" height="32" alt="" />
+                                <div class="infos">
+                                    <div class="name">Push the Feeling (feat. Big Narstie)</div>
+                                    <div class="artist">Nightcrawlers &amp; John Reid</div>
+                                </div>
+                            </div>
+                            <div class="track">
                                 <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAcDBQYECP/EACsQAAEDBAEEAgEDBQAAAAAAAAECAwQABREhBhITMUEHUSIVI5FhcYGhsv/EABoBAAEFAQAAAAAAAAAAAAAAAAABAgMEBQb/xAAgEQACAgEEAwEAAAAAAAAAAAABAgADBBESEyEUMVEi/9oADAMBAAIRAxEAPwDStxH3VdKASo1J+mzBkdpX8isZxL5eRdXy05xmWp8JJSIjgc948K6fZ+zWpHyjxpF0bgzHp0IrV2w/JjdDQV7HVn0dE+M+8VonMlPhna9a5bSOvpCk+8GuYRnfo1Fy35U4zZGo/alpuqnFrbcRBUlRaCdEqz43ofdQW/5P4XKgIkuzH46sZcbVGWotH6UpIKf7b3QMr7DinYY7ufFFUqPl/hqwSlNy97McAf8AVFL5cTimJsV6jqil0W6BFkod7bHbjpAdCxtIAGsn2KvFWWDyoJiFph1uMpXfSywG0xd+CUDJ9aG95Os0u+CqkT+TNuJbD7IZWlKnNIbJSQMn7zTY4OzyXi8GVEYVBeZkOdwJ2QNY1hJO9evVc/fkFfyPc2KcMMA0y8qzWK0xpdsttuZkvuqSX3GnHFJWwn8lALI/FRONAk6qr5NaoDPHYrlnsgjoUoKmfvKcKUgJzgk5x+QycfX1Tovlsv67O4JPDo70nfbTFIUAokflnII16IG6TnL7bMtsl6ZdAq39vpC4/QoJkZTlKR1eCMdKsZ9EbqFN+8FtZOy1FNFl4fiy2C3RpjbLrkeQ0l5ODvpUARmitbwPnVsk2m2Wu4PLTM7YbBSwQyhIAASpfj15Ps+aKtjIsQaFQZQelSeiYtuCXLhURhVu5U1JjSlKyibHKm+kYx0nGiAfsf5pu8U4fA/VoF34vyZ2XAacS44wsdxS0A7AIIB/iiinsiv2RHpa6LopjIRyhKHXGXCkgbzsK/g7/wBVS86etPKOKXBqeodqEDJR14IKkpOM59bxrdFFRWkgEQxjusAM8/LEZtntMxYy4qiSWSolGT5OARv+tFFFZK2v9nTnGqPtRP/Z" width="32" height="32" alt="" />
                                 <div class="infos">
-                                    <div class="name">Lady (Hear Me Tonight)</div>
+                                    <div class="name">No More Tears</div>
                                     <div class="artist">Modjo</div>
                                 </div>
                             </div>
                             <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAUGBAP/xAAtEAABAwMCBAUEAwEAAAAAAAABAgMEAAUREiETMUFRBhQiYXEjQoGhFTJSwf/EABkBAQEAAwEAAAAAAAAAAAAAAAMEAQIGB//EACURAAICAQQBAwUAAAAAAAAAAAECABEDEiExQVETYYEiobHR8P/aAAwDAQACEQMRAD8AiFsuIXFnwYZhIT9PWklQ1Y57+xrtcrcwl5KkyfPLdUFLOojI7aj1xTKxswpFubRPmqbWM8JtWSO9O2J8Rjw4i3CDHU6pWpTpGVKP2n5HzXO6qO89WJofSL6/rks4mRFfRMixzDakaWGkrQVpV75I35ZyBtiuE2yx4U4/yErzXE9a1xuuR3Ipjf5V1lX23DzCVQ7Y0QhDnoAUcDYDfl/3vWe1x4q/DDAmF7z59GEY4eyt/fl0pgwrmSqMxyHWlL58/MmVth912BAYaUl5whpx1I147auQ/FFVj0IXHhx5IRHitJVp0jSEjuO5OPzRSCaZWCttt95nhNNwpyI10S8hLadR4QBXvvjt+6cQr8iFe3ZNuZRGjKTpTxxxdII5nsdvxXB60PW4gzCeIvOTkFWex9+tbr27bH7QqJCiBt8aTxyPVq+7I68sdt6DUL32ljU1ULvnxEXiaY6/NUiUFcV8B0uL9JweukdNvanETyUe3wEYCnmt9PNBGeffOcdam59hus25KQHBOlux0JQI31AEhI2J/wBAYBxyq4RYnLbEtqbuUtLfa1bJJDJHNJPU9dqMqbtTYEwzYlChtiffn4i95VyuktSmkpKmvUAFYAHQDO5orbd5EZE9LdgefWsjBUknsO+5op1I73kjknigPfmTbDVyu3GkJbdfTqBUsJwBkbDbl8Acq22+MlyWpiS8hpKf65UAPg5OKKKDINxLlYjUB1G79+i+G7tHkWptD6wkodQknSoHGxJPfr+q7T7jdfEaBJuE2MzHR6mmEjASehwN/wAnNFFIhLEp1JMyLjRcwFtxZiRu6u2cyFJVHRIVglStecb7DCcfsb0UUU4AUACRaPWYsx/H6n//2Q==" width="32" height="32" alt="" />
+                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgAAAwEAAwAAAAAAAAAAAAAAAAQFBgEDB//EACwQAAEDAwQABQMFAQAAAAAAAAECAxEABAUGEiExBxMiQWEyUZEUFkNxobH/xAAYAQADAQEAAAAAAAAAAAAAAAADBAUGAv/EACgRAAEEAgIABAcBAAAAAAAAAAEAAgMRBCEFEhUiMWEGEzKBkaHB8P/aAAwDAQACEQMRAD8AjZq8w2mtPYi+vMbdZBV6fKS226BCgJmCKkXfiFhcK8EP6Wyto8qFAurTu+IkcU14nvO4vS+lXWEBb9reFwpWJ52TEV5zrfUF7q+9tn7izbt/JRsAQCaj4OAZ2NcW2Ddm0/IXWeq3I8XMSpClJw+VKAoSoOJmT1z9+K4a8UsDfvpab03kbm4WSEhDiNyifgDk/wDKz2MtFYvTy3Mc8i3u1plbjaXeRP547mODyKz+PzOZs83aZFZbunbYKQlLjYCVJVO4GADzJ57qk3io3GgD+0uZZSD02QvW8JmsNqXTOUft8S5aO2qw1Lzm5RVE8RRUrwntJ0dqJCWy2p26SW2/q/jPHNFQ8mL5Mzoxqk00ktHYbV7XbaLnFYtpSSoeeogEEzDcmB2eKyycKnygtDfrHqLUQpKfb4rX5pq3vcfp9+8feaSw4p1XkK9Th2ARu9pnmKkMFmwedft7q7umfrLVwkKUkBUgJVwT3HNbf4eMnhwLWX6717qPyHI5eNN1hb5RV+Ukb90gptSGEgh6CngB3n8911jFoU15qmYcV6g0eVKHuZ6/NVEXL/mFBSjjjZCQCfjgn4iYjjquXlW94ErvHL1qQFJFosIVyqVBSon29uqf46HIjc62/wC+6DNyEsDmswgXF2zon+BP6RQ01h8m2EQA6kqAnstyJHfR67oruxyLOwwmcuscq8Up51K1G4clSVFMCD3AEdz/AHRWE5kuOdL2FG/4FbglfLE18gp1bvR/Ch53F43UemsYyvIFpbCispaICpIjmR1SmP0Bik2V3ZJzFzF1sCpUgrMGRtPtz3RRU2PNngHSN1BHfGyT6gn/ANm2Jy5yoy7ouz6Nh8vb9OyY+8f7zSOQ0BizY2lm5m7kfpitKdu3cJMkKI75+9FFd+K5fp3QxjRNohqbxOOstOabyVjb3rt4bpQc3LAJSQIiRRRRQhI6Ql7jZKOAAKX/2Q==" width="32" height="32" alt="" />
                                 <div class="infos">
-                                    <div class="name">Got What You Need
-Explicit content</div>
-                                    <div class="artist">Big Hit &amp; Snoop Dogg</div>
-                                </div>
-                            </div>
-                            <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGwAAAgIDAQAAAAAAAAAAAAAAAAYFBwIECAP/xAAuEAABAwMDAwMDAwUAAAAAAAABAgMEBQYRABIhBzFBEyJhFEJRCCOBFSQycaH/xAAXAQEBAQEAAAAAAAAAAAAAAAACAAEE/8QAIBEAAgICAgIDAAAAAAAAAAAAAAECEQMhEhMEMUFRcf/aAAwDAQACEQMRAD8Apq0OnVw3PUo8eLDVGiutl5VQkAiOhoclW8Ag/wChk540zdLbkiWrXarZ11NRqhbNUeMaYWzuCVjIS6hQ5Izj/hGCNejtn9QbXrrlv0BVTDT8n0mA0VJQ5uGPVJHsSMcEkjHka33v063ymupiIbhORVKBM8yBsAPclP8Ann4xzrE7Nao1et/SNFiuxJtCcnz6PJSta3XGtyY2CNoUtPBznuQO3nSJQbOqlbpVVqcQR0QKY2hyS9IeDQSFZ24zyonHAHc6sXr1DrVmCDartcrMykeglSFylYadAJ9qcD7ScYJP2/GHprp1Vqn0GtluLTVyZLLwmSqegiM5NaIUEhSj96AobSfxwO2ptoxbo55ZZpDVLcS8ZTtQWkKStKdrbRwfZgnKiSRlXAGMAHOdGsUCRQbkXHnRgy8w6pmRHmJyEg8KSsAZ7HuOR3HOjRcb2NSrVHRFl9c7pui9I0NmkxI9GkzWGFLIK1RkKUB7l8AlWccjvjHfU7UnOodQuSbL9e44EAyHS1EYjpKPTSQEDIGfcMknxj51zhbEGuUufS6pT2Hly0rafiNpypLuHU4CiDgJz4Jznx51ZVt9W7pcq8xVOmLqD0p1pKWXkFb7XBLhbSDsUkbTwcAbhjtoZ8TyripNfgYuixXm7xkSCiUxX32B6ZSVsqUEqwoqIB54ISP5z4OiLAv96vw2mLguAsrko9Vt+KG0tNFQKiSQTjGRye/51RbHWe+jWV1CTXpS3UtKQ21tCWknwS2nCT/IOluBdNepdfj18zX3pq3vqi+XDudV9wUsc48FOcfGuXH4PXJPskxOd/BLddDCc6sXG7TFOFhyTuUVjH7mBvxzynPIPGjTqqxqJfKpFffrjFtrecD8lqWE+kUKHLrJJTuG4EH58DjRru5fYCq3nIEemsPQ3nHJrvD6HEJKUd+Unvn5049JuoFJsv6xU23RPkSODMQ/sdbb4/bSFJKcHHPYkHGjRpEJtzf0l2sS3bdalM01xW9puVj1Gs90ZBIIB7HyNT91XFQnnJkW3af/AGMppJ3SG9jkdzcFkIwSMDlPgEeMjOjRqq/ZXT0Kq3w402hxxbiGgQhKicIBOSEjxz+NGjRqI//Z" width="32" height="32" alt="" />
-                                <div class="infos">
-                                    <div class="name">Praise The Lord (Da Shine) [feat. Skepta]
-Explicit content</div>
-                                    <div class="artist">A$AP Rocky</div>
-                                </div>
-                            </div>
-                            <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAUEBggHA//EADMQAAIBAwMCAwUGBwAAAAAAAAECAwQFEQASIQYTBzGBFBUiQWEWIzIzcdIXQkNRdJGU/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAwDAQACEQMRAD8AZ9I3jwqhtlkS9fZbupRRCrMtKC/c7YDbsry27POf96tA6i8Blzg9Kf8AEP2ax08b1FQqRozyStsRFHJJOAP1zp8YoOmIqapiWCeRZ1E8zfimAPxrA3koXyLcPyGGFI0GkBefDI3Humi6S90938z2Hnt/3/K88fLPrpr9oPAQnOOk8/4I/ZrMll6nnuVzpIKOyVNZVJFhu3UuXlZY5B3GPyGXVm5A+7HOp1/sUNzo/a3ielj2J26yqZA5LfAu51OJgzK5JGSg+ZwV1YO+9VXzwXk6Wu62gdMi4PRzCmMNGA/c2Hbg7eDnGjWSaWGSCpenmRkljco6HzVgcEH10agZ9OSbLnJOeXp6WeoQeXxrExB9Dz6avljqaO8UMtVWosr0tTJBCXijqMJDQVEkYEmF3AOM8jkBc5wNc2tdUltusNRIDJAuY5VB5aNgVYD67SfXV56sjqq23NeLfLT1NSIQtWki79yBCFmjJ4wU3cAAKMLy2RqiIOkquw1sFPaK6puc9VUS0s1NFSbRthjSR3YliCqGRTgjB2ZOONeVDWXS22VpbjUGSGprTFFUJOEaZcSCZhJhiFJWPLgZIAGdenR1yophK17rlonm301VTwUxWR6dlUsFwrZLkYLAblCcA7uLheaxKi8+92pXs8FNSvS2mlBMRjRTiSaQK33QUADYQfh2g5JBIctuh7t5p5/wmopoJmBP8xjAOT9cZ9dGodfcErrxPVRbhCcRxBvPYoCrn64AJ+ujUCWUOGIPnpjbrzJT0po541qqJ8gwSkjbkgnawIK8gHHkSBkHGjRoLd/EWoMvfMdb3sq2faIvluA/peWHIxjy/TVWv3Ulbdg0ch7UL7S6q5ZpSowpd2JZsADgnA+QGjRpQqgcllHB+g0aNGg//9k=" width="32" height="32" alt="" />
-                                <div class="infos">
-                                    <div class="name">Bayside (Radio Edit)</div>
-                                    <div class="artist">Obskür</div>
+                                    <div class="name">Universal Joint</div>
+                                    <div class="artist">Secret Agent 23 Skidoo</div>
                                 </div>
                             </div>
                         </div>
@@ -287,7 +286,7 @@ Explicit content</div>
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 27 Dec 2026, 09:03:55 (timezone Asia/Kolkata) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 28 Dec 2026, 09:28:13 (timezone Asia/Kolkata) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
