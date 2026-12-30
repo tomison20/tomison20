@@ -31,7 +31,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 11" width="210" height="16">
                                 <g>
                                     <rect class="day" x="0" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
-                                    <rect class="day" x="15" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="15" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="30" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="45" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="60" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
@@ -143,13 +143,6 @@
                         </div>
                         <div class="tracklist">
                             <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAHAAAAgEFAQAAAAAAAAAAAAAAAAcGAQIDBQgE/8QAMRAAAgECBQIDBwMFAAAAAAAAAQIDBBEABQYSIQcxCEFRExQVIjd1sxcjYTNCcYGR/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAECA//EAB0RAQACAwEAAwAAAAAAAAAAAAEAAhEhMRIDE0H/2gAMAwEAAhEDEQA/ALvFDr/VWl+oNHQ6fzuqoKR8vjlaKLbYuZJATyDzYDEc6fan6haoopKmTWtfCA5RUKqN1uSQdvPp/GMXjI+qFB9ri/LLhXdPmzA58sOUVNTBVyrsT2EpjLXI7kc2tzgsLXUzzvc6DqBrqCEyNrvMCAwFlUEm/A/t/wB38hjSaqzbXeTUTVH6g1a7ASQyKd3BI5twOLX55IxSqyPUSwJRtn9a84ZtzmI8Nx8pk72v24/xwRhM65qM2arSlzquqqmSBmUJPIX2Wt2v64iorqGcdj48Luv9Vap6gVtFqDO6qvpEy55Vil22DiSMA8DvYnBiMeDf6oV/2qT8sWDGjKq6lPGP9UKD7XF+WXC26YZrFkmqoq6o/popUkeVyBfDY8W+UVdd1Ly+WBFEXw2NN7NYbvaSG3r2OE7BkFXSy7HnRGcBSqLvv2I78emF6DTF4tbKE6wi6k6fkpoVXOKd6hlSNAzAXJsOQP5OOXuqtb8Q1NJUiB4UkLNHuW25LgAg3sRwe2Nxo/J92qspjWRVnSdZLyBflCHcWIC9gFv3v6Yk/VtW1tLQVWUSs9NOLwrVJsaF4y0ciLYWUMBG5Ung8+ZxBeps5H9N+PZl8G/1PzD7VJ+WLBjZeErJqzLep2ZvUKhiXLXQyIwK7jJGQP8AgODGmR5HUTSR29TemcGts5Wqmr6ulKwxQ/twq44ZjuBJBvZzfETboFRvGiPneYMQFsfdEFtx5v8AN5Hni1ue4NsGDEtSWWQnopuiAp0ilg1BXxzsrIZBRR+1ClSCCS3AIuOOee+M8HRKKPLFooM7rYqUs0oT3SO6swUHm97EAXHmV724wYMS0qmyFfksORkh6b9N6fRubGqgrayoMkEkbCWFVXcWU7rg37KAAb+ZvzgwYMWaiz+T/9k=" width="32" height="32" alt="" />
-                                <div class="infos">
-                                    <div class="name">Stayin' Alive</div>
-                                    <div class="artist">Bee Gees</div>
-                                </div>
-                            </div>
-                            <div class="track">
                                 <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgABAAMBAQEAAAAAAAAAAAAAAAEDBQQCCP/EACIQAAEEAgEEAwAAAAAAAAAAAAABAgMRBBIUExUhYQUxYv/EABgBAQEBAQEAAAAAAAAAAAAAAAABAwQC/8QAHhEAAwACAQUAAAAAAAAAAAAAAAECAxExBBJBccH/2gAMAwEAAhEDEQA/APlUAuWCRIuorF0utiFUt8IpBNKWNgkczdGrrdWNoql1wikAFPJJoYGQyulkyObF6SzPBKna0a4crxV3I3kx8HkoizLx6vqV5uji+QniS4sR7li/Rwbu11vweTOcentvZ1ZetVS5iUt+fnogAGpwAAAGhw8XtC5XcIuVtrxNHbVf3tVezPAAAAAP/9k=" width="32" height="32" alt="" />
                                 <div class="infos">
                                     <div class="name">Love Me (feat. Drake &amp; Future)
@@ -158,18 +151,25 @@ Explicit content</div>
                                 </div>
                             </div>
                             <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGwAAAwEAAwEAAAAAAAAAAAAAAAQFAwECBgj/xAAsEAACAQMDBAEDAwUAAAAAAAABAgMABBESITEFE0FRYQYigRQVkUNxodHh/8QAGQEBAQEAAwAAAAAAAAAAAAAAAQIAAwQF/8QAHREBAAMBAAIDAAAAAAAAAAAAAQACESEDEjFRYf/aAAwDAQACEQMRAD8A+fO1bQxRSNMJpDgtENsZHv2DWU8kOs9qM4YbjGMb+N/VNWsyG0uXuMOShVdgW1eN/Xz+K6F1FxFJbxqrKOVIwCBjzQsoOTC3MCTEyqXVkbCjlW8Zzzjmq9507p0CQ3C3GqK4R2RdJGlgAQvPv7fXzU2bsvDEGBS4DEMyp9pX2TnJOf5FMCKWKO5iEAfKqQyrq2xsc+M8/wCqdCBVfiNz9NiH0xJKEgE8FxiSYSscqdlAAGD/AHz4oqPIpWAjQwK41bnb8Giq2GM3tezb3kHcjSSMOpdXOxGfPxW/XpLWa5Y2ccSwqP6bHckk53/ilLaTt3CzSDVpYMMrnJHjHqqPQ7GPq2qJpBDLbqD3CAVZcnII8n88VHp+zkvbqBJgkDKIIIyGeTI1HO2MAevJpq2nuLAXEZU6s4PPPsU9b9HDT3t3Z3cEi2ZEudwAvIJGOM7YHGc0jDJPKAv6oa0YlEZSQTtjSfnHxxWa6Qrdq6TjvSXHT7ma41SOWVe4+58bZ/FFUZruaH6Ye2urAiW4lMi3RUDY4yvG2dOdjRQh9zWVwyRbeS3NwBdqzRg76Tg/9/xW9lfT295NP0/VD3dSmGMnOjnnHjHNFFJyD1jEkrfpbZHjeNG3aRmIDIxzuF2x5+cUrA8Ud59uprdGDHQxGsA7/IGPyKKKleSmpPW9Q690fqUaWn7IbdYdRGm6eTKgEbA8UUUV1/JZ2eh4aVa9J//Z" width="32" height="32" alt="" />
+                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAQFBgcCA//EADEQAAIBAwMDAgQDCQAAAAAAAAECAwQFEQAhMQYSQRMiFVFhcQcUkSMyQlNiobHB0f/EABgBAAMBAQAAAAAAAAAAAAAAAAQFBgMH/8QAKREAAQQBAgUCBwAAAAAAAAAAAQACAwQRBSEGEhMxQRQiFSNRYZGh4f/aAAwDAQACEQMRAD8Az2io2qpWUMEVVLM7AkKB9t/+6lKyyR2yleouEsvaM4RE9ze5V2BO+SwwPI340pQVM9IXEDoveMN3KDsDnz9RnTbXCreMtHWyJEW7UPb6YJxuOOdOdRittmDWSBjT+T+ljWdCWEuaSVIQdP0xx3f1ctnIBwT7Sfv8yNe3wClXCywqOPcJDjO+fAPj++2kun1a517QVlVUuSuUQM3vI5434+WuerbLLZq5EcSKkqkr3tn74+m450sFGwbPppLBDu/b+ph8sVvUtYMfTO6jr3HTwyQxU8SxyKgMva/cO474z9sD76NJFdGqeCk6JgYTnHkpK+UPcSBhPSU4aNlzjII1bbqKy49JUrV9RHPTUkYKR08IiCvx6pYEnG4GDjJ1aOj7db7d081zr6VamSR/5YdlXOBgH9dQ9ll6dvXU81HZ7bBHbgwmqZQhBY7nswThQSCWIHAI86nOIeI4JbfLFESITufBx3CZ0KTo4ve7d42+yzn4tVWlTcaVJmVWUKkQw7Lndtx+gPjnVpa5XXqq4wXOS1RUNDHEVElQ472XnLKThQMZzjO+3OrNfrtSVHVdUYVWdI1jijaA5D+0OcEHGxbVVvt2kqYZKOmwlN3EsqDZj/kjQljUPicjbIZyHCXSTz0ya4Htz3VIvvVVFV9R0dLa3eakQmN52QJ6rMRwB/CDxnfnRp6z9DBC13rIni7GHpxNt3HP72OR/s6NV+gwzTVssfsD5WNi1HI8loytAlvNFaaWBPhQmrnk9AJjtFQGIILNwcY87jxq89MdIW6xU3q08b/nZcySvI2SWbwfoM40aNcx4pBr3enGdnO3VXpjurGC4dgFg72q+xfiNfGrGmhjkqpsOF7Y5CTyo441pVnttvobc7ymJMKf28zAYPjc7DfRo02sDphob5AUXrD3GblztlL3S/2uQLD8QoXMxC5WpQlSfoDvv8tGjRoqrenqs5InYCHbXY0bL//Z" width="32" height="32" alt="" />
                                 <div class="infos">
-                                    <div class="name">Surround Sound (feat. 21 Savage &amp; Baby Tate)
+                                    <div class="name">OK
 Explicit content</div>
-                                    <div class="artist">JID</div>
+                                    <div class="artist">Joey Valence &amp; Brae</div>
                                 </div>
                             </div>
                             <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgABAAMBAQEAAAAAAAAAAAAAAAQFBgIDAf/EACwQAAIBAwMEAQIGAwAAAAAAAAECAwAEEQUSIRMxQVFhFCIGMjNCgZFxksH/xAAYAQADAQEAAAAAAAAAAAAAAAADBAYHBf/EACURAAEDAwQCAgMAAAAAAAAAAAEAAgMEETEFBiFBEmGBkcHh8P/aAAwDAQACEQMRAD8ApquNE0C51PbKzpa2ecG4mOF7gHHPJGckeue1dfhvTIbyWS51B3h0+Dh5QhZQ5BKhsA4HHfGOw81capeSarMk08aJEn6MQXCqOwYj2R48DjxTmp6pHp8fk/JwFNaLokupyeLcdqr1LSdNtbCRrfUWubxG4jRMoy7sfmAxnHPeqGtQxYsVRnZh4V1Df64xUS7tfqIpOom2YLvjlC7d/tWHuuRRbkEr7TCwPtdzUtouhZ5QG5Hr9qipSlVY5UORbgqRZO3Xij6jCJnG5dxwc4zxWklDO+yM4baSD87sH+hWT8j3WpsJ+pZLM23qt9oTdgsfJGfiozdcD7xzN56/K0LZFUwCWncbHN/WFGOFaIWMyJbxseq+fuyD581IhkeQGdiwR5GfaT+08AYrnZbFyfo2D+ul/wB7V7cyPlmWJQQGkcExw+i5A7+hU4GyVLhBCwknsjn+9quLoqRrqmoeAB0CbfA6xhZ3U4hFeShFIj3Hb6+cfzSvXWLyO7njW2Qpawr048925yWb5J5NK1ClY6KFsbjcgALGK2Rs9Q+RnAJJ+1AoP8mlKKQDlLhxbhTrPUOju+pWW5XGFQzFV/nHJ/sV8vdTuLqBLclYrVDlYIxhQfZ9n5OTSlDZDGw3Y0C6O+ollHi9xIChUpSipdf/2Q==" width="32" height="32" alt="" />
+                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAUGAgQH/8QALBAAAQMCBQEHBQEAAAAAAAAAAQIDBAARBRITITFRBhQiMkFhcSOBgpGhsf/EABoBAAIDAQEAAAAAAAAAAAAAAAIDAAEEBQb/xAAbEQADAQEBAQEAAAAAAAAAAAAAAQIRIQMSMf/aAAwDAQACEQMRAD8AW9pJOI4Qpl9D7ao775aAKDdG+3Ct/wCVxKxp5ICHi1qaiAFA8JI8Ry57k325q/XBZmYW+1IZDzeZaigj1BuP7U4/2WuhLpisM5vqAWJv4rAi3268g15yFLnqO3vcMYdKZm4SHVKW5JQzqPoir1C2f3YD3JsK5IqJDjLLr4dYDrYcAcUL2uRvY7cfo1iSxGwRzEYbS0xpnd3G9PyAqv5FE7cG/T3FZ7NZm4KW5as0xRuuyrk8gAW9LDj5pj80obSKT6ZmsjIcq1lWYAnNcHeimM9kaIOXhSf9oparg0r8Pmw9F57VaSUqVc3vyTb3ruTLw955D5VGdcYCpCSrbIUJJzcelr15vgStTGkrJOkGl50gHi53/Zp1iDPd8NnvwiC4uOptxCwT4Vc/yjlfLSEUkeTGc4/iEx6Slb7yyTmKz5yblR6nmr2JLLcbDMUhwS3CjsLakBChmzi1lge1/SlbmCSprEWdGjaiXgtNmxuSmxO35UwwJqWphyGpiSEXKVp01cEb7da1etc0HzS3rKRlqJNw9lanLvvFJUALG99/mipKEl1uaUuOKUEJSlKSeBccD04orDU9HoMDU+ziRkMpzjLlKeovVUZrjyTnZDZsObn7EW3ooo7/AEFoVw33MJmFMZwuoacUtLZzJyqV5rEG44Fdy+1MsI+nHWXjcqcC7EjoPDt80UVPtvNIoQgdU09Mbf7tJbeuApTjwWLfASN70UUUVW6elqFKw//Z" width="32" height="32" alt="" />
                                 <div class="infos">
-                                    <div class="name">Jalebi Baby</div>
-                                    <div class="artist">Tesher</div>
+                                    <div class="name">Low (feat. T-Pain)</div>
+                                    <div class="artist">Flo Rida</div>
+                                </div>
+                            </div>
+                            <div class="track">
+                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGwAAAgIDAQAAAAAAAAAAAAAAAAQFBgEDBwL/xAAvEAACAQMEAAQFAgcAAAAAAAABAgMABBEFEiExBhMiQRQVUWFxgcEHMkKRk6HR/8QAGQEAAwEBAQAAAAAAAAAAAAAAAgMEAQAF/8QAHhEBAAICAgMBAAAAAAAAAAAAAQACAxEEIRIxQVH/2gAMAwEAAhEDEQA/AOWWFvDawu0iu2OeF/enfCt9puteKLPSJpHs4J2KtduBtTCk9Ej6VjVg0DRhXYKwOQKT1CaaPUNPSOSJLc20bFSqZZizA9jJ4GKr5FmttEbwgcQjrc6XqX8O7W1b160khjKecsSKdudu4AlsHk8e5AJAPVco8QyLpOsXFhIxmCO3lyx4Kypk4YYJ7Az3TE1xqc0dyLq8BmCMyys8bjhuBkHg+3NV/WFuoZreSK4ilhKKxI2j1E9fnHFTWWV0v+sZtriN5924BMdniioZGdri8MYORIcKozRQjCtkPsvfiWYL5HPODSTavp002lJc2vxUdrhZ/R7eo7c945ByOj1Vc1LU3nfdNdFpACAgQYFabfVrq3sp4reUKkmM+kfXPf1yKo5GUvdSedw8bTCVs+pZPi47CK18iS9siwZLuUhZP6hxHj7Z3KeR+a0XgifRPMW3knt1kKmQOoKEcKSoORyf7VB6nqCC3jM0S3Er7ZNzk4BwR0O+B+KybqzgSBLa5fDRgSYXaM95IB79v0pO/I7jCzW/UsfgxvDI0TXn1iSb507t8DsDbVP3xwc/eiqSkywzttlG0tnIHH/aK4dfIfkPe2eTHItyJoygYMGAPPPf61NL4k1JEzs05n3BsfCRjOPc4HvRRTGpI62SI32qTtIdrwvGP5cQhQD3wPYZJ/akvmU5I9MH+Fef9UUUtIe3cVkYySs5ABY5wOqKKKyZP//Z" width="32" height="32" alt="" />
+                                <div class="infos">
+                                    <div class="name">Midnight City</div>
+                                    <div class="artist">M83</div>
                                 </div>
                             </div>
                         </div>
@@ -287,7 +287,7 @@ Explicit content</div>
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 29 Dec 2026, 10:51:08 (timezone Asia/Kolkata) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 30 Dec 2026, 09:45:24 (timezone Asia/Kolkata) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
